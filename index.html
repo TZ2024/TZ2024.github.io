@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website</title>
+    <meta name="description" content="Professional personal website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#home">Your Name</a>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <p class="eyebrow">WORK ASSISTANT READY</p>
+        <h1>Hi, I’m <span>Your Name</span>.</h1>
+        <p class="lead">
+          I help teams and clients turn ideas into practical, reliable outcomes.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Work with me</a>
+          <a class="btn btn-ghost" href="#projects">See projects</a>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <h2>About</h2>
+        <p>
+          I’m a professional focused on execution, quality, and clear communication.
+          Use this section to describe what you do, what industries you serve, and
+          why people trust you.
+        </p>
+      </section>
+
+      <section id="projects" class="section container">
+        <h2>Featured Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Project One</h3>
+            <p>Brief description of your impact and results.</p>
+          </article>
+          <article class="card">
+            <h3>Project Two</h3>
+            <p>Brief description of your impact and results.</p>
+          </article>
+          <article class="card">
+            <h3>Project Three</h3>
+            <p>Brief description of your impact and results.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <h2>Contact</h2>
+        <p>
+          Reach me at
+          <a href="mailto:you@example.com">you@example.com</a>
+          or connect on
+          <a href="#" aria-label="LinkedIn profile">LinkedIn</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -2,8 +2,8 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:**
-- **What to call them:**
+- **Name:** Ting
+- **What to call them:** Ting
 - **Pronouns:** _(optional)_
 - **Timezone:** America/Detroit
 - **Notes:**
