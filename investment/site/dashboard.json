@@ -1,0 +1,4772 @@
+{
+  "updated_at": "2026-03-13 06:20:56",
+  "valuation_mode": "CN_LIVE_QUOTE_US_ACCOUNT",
+  "fx": {
+    "pair": "USD/CNY",
+    "spot_rate": 6.881317,
+    "nav_rate": 6.88,
+    "nav_rate_date": "2026-03-13",
+    "mode": "DISPLAY_ONLY",
+    "note": {
+      "en": "FX is used for display conversion only.",
+      "zh": "汇率仅用于展示换算，不参与风险计算。"
+    }
+  },
+  "cn": [
+    {
+      "market": "CN",
+      "code": "510300",
+      "name": "沪深300ETF华泰柏瑞",
+      "price": 46.77,
+      "chg": -0.36,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "520660",
+      "name": "港股通央企红利ETF南方",
+      "price": 11.27,
+      "chg": -0.97,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "513910",
+      "name": "港股央企红利ETF",
+      "price": 16.63,
+      "chg": -1.01,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "513120",
+      "name": "港股创新药ETF",
+      "price": 11.62,
+      "chg": -1.11,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1413.64,
+      "chg": 1.55,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600938",
+      "name": "中国海油",
+      "price": 42.0,
+      "chg": -2.33,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "price": 27.42,
+      "chg": -0.29,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601088",
+      "name": "中国神华",
+      "price": 48.92,
+      "chg": -0.69,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601398",
+      "name": "工商银行",
+      "price": 7.2,
+      "chg": 0.56,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601939",
+      "name": "建设银行",
+      "price": 9.15,
+      "chg": 0.55,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "603259",
+      "name": "药明康德",
+      "price": 90.87,
+      "chg": -1.13,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601919",
+      "name": "中远海控",
+      "price": 15.78,
+      "chg": -1.0,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "603228",
+      "name": "景旺电子",
+      "price": 62.14,
+      "chg": -2.39,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "price": 55.11,
+      "chg": -0.34,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601899",
+      "name": "紫金矿业",
+      "price": 35.77,
+      "chg": -2.67,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "301165",
+      "name": "锐捷网络",
+      "price": 91.94,
+      "chg": -4.82,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601816",
+      "name": "京沪高铁",
+      "price": 5.1,
+      "chg": 0.2,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601985",
+      "name": "中国核电",
+      "price": 9.24,
+      "chg": 0.87,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "300502",
+      "name": "新易盛",
+      "price": 394.03,
+      "chg": 4.03,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "300308",
+      "name": "中际旭创",
+      "price": 542.02,
+      "chg": 1.35,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "300394",
+      "name": "天孚通信",
+      "price": 325.0,
+      "chg": -2.71,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600886",
+      "name": "国投电力",
+      "price": 14.78,
+      "chg": -1.53,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600584",
+      "name": "长电科技",
+      "price": 45.48,
+      "chg": -0.55,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600601",
+      "name": "方正科技",
+      "price": 10.52,
+      "chg": 0.0,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "002463",
+      "name": "沪电股份",
+      "price": 81.18,
+      "chg": 6.34,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "600036",
+      "name": "招商银行",
+      "price": 39.76,
+      "chg": 0.66,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601857",
+      "name": "中国石油",
+      "price": 12.05,
+      "chg": -1.47,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "601888",
+      "name": "中国中免",
+      "price": 73.29,
+      "chg": -0.61,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 99.67,
+      "chg": 0.58,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 397.0,
+      "chg": 0.38,
+      "ts": 0,
+      "source": "eastmoney"
+    },
+    {
+      "market": "CN",
+      "code": "513130",
+      "name": "恒生科技ETF",
+      "price": 6.33,
+      "chg": -0.63,
+      "ts": 0,
+      "source": "eastmoney"
+    }
+  ],
+  "us": [
+    {
+      "market": "US",
+      "code": "ADBE",
+      "name": "ADBE",
+      "price": 269.78,
+      "chg": -4.25,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "AMZN",
+      "name": "AMZN",
+      "price": 209.53,
+      "chg": -4.3,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "ANET",
+      "name": "ANET",
+      "price": 134.03,
+      "chg": -3.85,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "ARKK",
+      "name": "ARKK",
+      "price": 70.64,
+      "chg": -4.53,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "ARKW",
+      "name": "ARKW",
+      "price": 127.08,
+      "chg": -2.76,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "BABA",
+      "name": "BABA",
+      "price": 134.2,
+      "chg": 2.95,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "BDRY",
+      "name": "BDRY",
+      "price": 10.4,
+      "chg": -9.72,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "BIDU",
+      "name": "BIDU",
+      "price": 123.16,
+      "chg": 4.43,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "BILI",
+      "name": "BILI",
+      "price": 24.9,
+      "chg": -2.54,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "BRK.B",
+      "name": "BRK.B",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "yahoo_err"
+    },
+    {
+      "market": "US",
+      "code": "BTU",
+      "name": "BTU",
+      "price": 35.93,
+      "chg": 7.96,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "COP",
+      "name": "COP",
+      "price": 120.26,
+      "chg": 2.94,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "COST",
+      "name": "COST",
+      "price": 1003.32,
+      "chg": 2.11,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "CVX",
+      "name": "CVX",
+      "price": 196.97,
+      "chg": 3.72,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "GOOG",
+      "name": "GOOG",
+      "price": 303.21,
+      "chg": 0.76,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "GOOGL",
+      "name": "GOOGL",
+      "price": 303.55,
+      "chg": 0.89,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "IGV",
+      "name": "IGV",
+      "price": 84.99,
+      "chg": -3.0,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "JPM",
+      "name": "JPM",
+      "price": 282.89,
+      "chg": -3.63,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "KWEB",
+      "name": "KWEB",
+      "price": 30.06,
+      "chg": 2.24,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "LIT",
+      "name": "LIT",
+      "price": 71.15,
+      "chg": 2.91,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "MSFT",
+      "name": "MSFT",
+      "price": 401.86,
+      "chg": -2.15,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "NEE",
+      "name": "NEE",
+      "price": 91.73,
+      "chg": 0.66,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVDA",
+      "price": 183.14,
+      "chg": -0.11,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "OIH",
+      "name": "OIH",
+      "price": 372.47,
+      "chg": -1.63,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "PDD",
+      "name": "PDD",
+      "price": 101.62,
+      "chg": 0.87,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "QQQ",
+      "name": "QQQ",
+      "price": 597.26,
+      "chg": -1.91,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "SMCI",
+      "name": "SMCI",
+      "price": 30.9,
+      "chg": -4.16,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "SOXX",
+      "name": "SOXX",
+      "price": 330.19,
+      "chg": -2.24,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "SPY",
+      "name": "SPY",
+      "price": 666.06,
+      "chg": -2.24,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "TRUMP",
+      "name": "TRUMP",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "yahoo_err"
+    },
+    {
+      "market": "US",
+      "code": "TSLA",
+      "name": "TSLA",
+      "price": 395.01,
+      "chg": -2.6,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "VOO",
+      "name": "VOO",
+      "price": 612.5,
+      "chg": -2.28,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "XLE",
+      "name": "XLE",
+      "price": 57.51,
+      "chg": 1.82,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "XLF",
+      "name": "XLF",
+      "price": 48.83,
+      "chg": -4.68,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "XLP",
+      "name": "XLP",
+      "price": 84.25,
+      "chg": -1.36,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "XLU",
+      "name": "XLU",
+      "price": 46.5,
+      "chg": -0.85,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "XLY",
+      "name": "XLY",
+      "price": 111.52,
+      "chg": -4.32,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "XOM",
+      "name": "XOM",
+      "price": 153.53,
+      "chg": 1.84,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "US",
+      "code": "ZIM",
+      "name": "ZIM",
+      "price": 27.2,
+      "chg": -4.36,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    }
+  ],
+  "signals": [
+    {
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVDA",
+      "price": 183.14,
+      "level": "BUY_ZONE",
+      "message": "在计划买点区间内（180.0-190.0）",
+      "final_action": "暂缓",
+      "reason": "仓位超配，先再平衡后再考虑加仓"
+    },
+    {
+      "market": "US",
+      "code": "SPY",
+      "name": "SPY",
+      "price": 666.06,
+      "level": "BUY_ZONE",
+      "message": "低于买点区间，考虑分批吸纳（680.0-690.0）",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "CN",
+      "code": "510300",
+      "name": "沪深300ETF华泰柏瑞",
+      "price": 46.77,
+      "level": "TAKE_PROFIT",
+      "message": "偏离买点区间较大，可分批止盈/再平衡",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "CN",
+      "code": "520660",
+      "name": "港股通央企红利ETF南方",
+      "price": 11.27,
+      "level": "TAKE_PROFIT",
+      "message": "偏离买点区间较大，可分批止盈/再平衡",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "CN",
+      "code": "513910",
+      "name": "港股央企红利ETF",
+      "price": 16.63,
+      "level": "TAKE_PROFIT",
+      "message": "偏离买点区间较大，可分批止盈/再平衡",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "CN",
+      "code": "600938",
+      "name": "中国海油",
+      "price": 42.0,
+      "level": "TAKE_PROFIT",
+      "message": "偏离买点区间较大，可分批止盈/再平衡",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "CN",
+      "code": "601088",
+      "name": "中国神华",
+      "price": 48.92,
+      "level": "TAKE_PROFIT",
+      "message": "偏离买点区间较大，可分批止盈/再平衡",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "price": 27.42,
+      "level": "HOLD",
+      "message": "观察中",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "US",
+      "code": "COST",
+      "name": "COST",
+      "price": 1003.32,
+      "level": "HOLD",
+      "message": "观察中",
+      "final_action": "执行",
+      "reason": ""
+    },
+    {
+      "market": "US",
+      "code": "MSFT",
+      "name": "MSFT",
+      "price": 401.86,
+      "level": "HOLD",
+      "message": "观察中",
+      "final_action": "执行",
+      "reason": ""
+    }
+  ],
+  "divergence_signals": [
+    {
+      "market": "CN",
+      "code": "600036",
+      "name": "招商银行",
+      "direction": "Bearish Divergence",
+      "confidence": "high",
+      "buy_candidate": false,
+      "important_holding": true,
+      "target_chg": 0.66,
+      "reference_avg_chg": -4.11,
+      "gap_chg": -4.77,
+      "support_count": 0,
+      "pressure_count": 2,
+      "summary": "自身涨跌幅 0.66% 强于参考组均值 -4.11%（差 -4.77%）",
+      "references_summary": "XLF -4.68%；JPM -3.63%",
+      "message": "Bearish Divergence: 自身涨跌幅 0.66% 强于参考组均值 -4.11%（差 -4.77%）；参考组：XLF -4.68%；JPM -3.63%"
+    }
+  ],
+  "important_holdings": [
+    {
+      "market": "CN",
+      "code": "300308"
+    },
+    {
+      "market": "CN",
+      "code": "510300"
+    },
+    {
+      "market": "CN",
+      "code": "513910"
+    },
+    {
+      "market": "CN",
+      "code": "520660"
+    },
+    {
+      "market": "CN",
+      "code": "600036"
+    },
+    {
+      "market": "CN",
+      "code": "600519"
+    },
+    {
+      "market": "CN",
+      "code": "600900"
+    },
+    {
+      "market": "CN",
+      "code": "601398"
+    },
+    {
+      "market": "CN",
+      "code": "601919"
+    },
+    {
+      "market": "CN",
+      "code": "601939"
+    },
+    {
+      "market": "US",
+      "code": "BRK.B"
+    },
+    {
+      "market": "US",
+      "code": "COST"
+    },
+    {
+      "market": "US",
+      "code": "MSFT"
+    },
+    {
+      "market": "US",
+      "code": "NVDA"
+    },
+    {
+      "market": "US",
+      "code": "SPY"
+    }
+  ],
+  "allocations": [
+    {
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "target_weight_market": 0.14516129032258063,
+      "current_weight_market": 0.7979494603787403,
+      "deviation_pct_market": 65.27881700561596,
+      "market_value": 7540000.0,
+      "tier": "Core",
+      "zone_low": 9.52,
+      "zone_high": 19.52,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "510300",
+      "name": "沪深300ETF",
+      "target_weight_market": 0.2580645161290322,
+      "current_weight_market": 0.0,
+      "deviation_pct_market": -25.80645161290322,
+      "market_value": 0.0,
+      "tier": "Core",
+      "zone_low": 20.81,
+      "zone_high": 30.81,
+      "zone_status": "UNDER"
+    },
+    {
+      "market": "CN",
+      "code": "513910",
+      "name": "港股央企红利ETF",
+      "target_weight_market": 0.19354838709677416,
+      "current_weight_market": 0.0,
+      "deviation_pct_market": -19.354838709677416,
+      "market_value": 0.0,
+      "tier": "Core",
+      "zone_low": 14.35,
+      "zone_high": 24.35,
+      "zone_status": "UNDER"
+    },
+    {
+      "market": "CN",
+      "code": "520660",
+      "name": "港股通央企红利ETF",
+      "target_weight_market": 0.19354838709677416,
+      "current_weight_market": 0.0,
+      "deviation_pct_market": -19.354838709677416,
+      "market_value": 0.0,
+      "tier": "Core",
+      "zone_low": 14.35,
+      "zone_high": 24.35,
+      "zone_status": "UNDER"
+    },
+    {
+      "market": "CN",
+      "code": "600938",
+      "name": "中国海油",
+      "target_weight_market": 0.11290322580645161,
+      "current_weight_market": 0.007278907677035777,
+      "deviation_pct_market": -10.562431812941583,
+      "market_value": 68780.0,
+      "tier": "Core",
+      "zone_low": 6.29,
+      "zone_high": 16.29,
+      "zone_status": "UNDER"
+    },
+    {
+      "market": "CN",
+      "code": "601088",
+      "name": "中国神华",
+      "target_weight_market": 0.09677419354838708,
+      "current_weight_market": 0.00877321091053018,
+      "deviation_pct_market": -8.80009826378569,
+      "market_value": 82900.0,
+      "tier": "Satellite",
+      "zone_low": 0,
+      "zone_high": 5,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "CN",
+      "code": "601398",
+      "name": "工商银行",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0526710141154508,
+      "deviation_pct_market": 5.26710141154508,
+      "market_value": 497700.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "600036",
+      "name": "招商银行",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.04096634431201729,
+      "deviation_pct_market": 4.096634431201728,
+      "market_value": 387100.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "600519",
+      "name": "贵州茅台",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.03143751547746798,
+      "deviation_pct_market": 3.143751547746798,
+      "market_value": 297060.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "601939",
+      "name": "建设银行",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.018414218316432467,
+      "deviation_pct_market": 1.8414218316432467,
+      "market_value": 174000.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "300308",
+      "name": "中际旭创",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.01685853435521662,
+      "deviation_pct_market": 1.6858534355216621,
+      "market_value": 159300.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "601919",
+      "name": "中远海控",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.01514410713265222,
+      "deviation_pct_market": 1.514410713265222,
+      "market_value": 143100.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "CN",
+      "code": "513130",
+      "name": "恒生科技ETF",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.00509671697769763,
+      "deviation_pct_market": 0.509671697769763,
+      "market_value": 48160.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "CN",
+      "code": "600886",
+      "name": "国投电力",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.00270498517337939,
+      "deviation_pct_market": 0.270498517337939,
+      "market_value": 25560.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "CN",
+      "code": "601985",
+      "name": "中国核电",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.00270498517337939,
+      "deviation_pct_market": 0.270498517337939,
+      "market_value": 25560.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "target_weight_market": 0.10526315789473685,
+      "current_weight_market": 0.38004743672044133,
+      "deviation_pct_market": 27.47842788257045,
+      "market_value": 179064.07,
+      "tier": "Core",
+      "zone_low": 5.53,
+      "zone_high": 15.53,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "US",
+      "code": "BRK.B",
+      "name": "Berkshire Hathaway B",
+      "target_weight_market": 0.2631578947368421,
+      "current_weight_market": 0.08410263280335474,
+      "deviation_pct_market": -17.905526193348738,
+      "market_value": 39626.0,
+      "tier": "Core",
+      "zone_low": 21.32,
+      "zone_high": 31.32,
+      "zone_status": "UNDER"
+    },
+    {
+      "market": "US",
+      "code": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "target_weight_market": 0.3157894736842105,
+      "current_weight_market": 0.16187441264946387,
+      "deviation_pct_market": -15.391506103474665,
+      "market_value": 76269.14,
+      "tier": "Core",
+      "zone_low": 26.58,
+      "zone_high": 36.58,
+      "zone_status": "UNDER"
+    },
+    {
+      "market": "US",
+      "code": "GOOG",
+      "name": "GOOG",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.05288452334547395,
+      "deviation_pct_market": 5.2884523345473955,
+      "market_value": 24917.2,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "OVER"
+    },
+    {
+      "market": "US",
+      "code": "MSFT",
+      "name": "Microsoft",
+      "target_weight_market": 0.18947368421052632,
+      "current_weight_market": 0.1629382920649741,
+      "deviation_pct_market": -2.653539214555223,
+      "market_value": 76770.4,
+      "tier": "Core",
+      "zone_low": 13.95,
+      "zone_high": 23.95,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "AMZN",
+      "name": "AMZN",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.008697213160591204,
+      "deviation_pct_market": 0.8697213160591204,
+      "market_value": 4097.8,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "COST",
+      "name": "Costco",
+      "target_weight_market": 0.12631578947368421,
+      "current_weight_market": 0.13273843019992979,
+      "deviation_pct_market": 0.6422640726245571,
+      "market_value": 62541.36,
+      "tier": "Core",
+      "zone_low": 7.63,
+      "zone_high": 17.63,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "ARKK",
+      "name": "ARKK",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.004579482378921477,
+      "deviation_pct_market": 0.45794823789214767,
+      "market_value": 2157.68,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "BABA",
+      "name": "BABA",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0034245303349957324,
+      "deviation_pct_market": 0.34245303349957323,
+      "market_value": 1613.51,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "TSLA",
+      "name": "TSLA",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0016829228443134322,
+      "deviation_pct_market": 0.16829228443134323,
+      "market_value": 792.93,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "BIDU",
+      "name": "BIDU",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0014190435646374345,
+      "deviation_pct_market": 0.14190435646374344,
+      "market_value": 668.6,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "VOO",
+      "name": "VOO",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0013314729133108707,
+      "deviation_pct_market": 0.13314729133108708,
+      "market_value": 627.34,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "ARKW",
+      "name": "ARKW",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0012799195657412575,
+      "deviation_pct_market": 0.12799195657412574,
+      "market_value": 603.05,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "PDD",
+      "name": "PDD",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0011226489582934055,
+      "deviation_pct_market": 0.11226489582934056,
+      "market_value": 528.95,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "ADBE",
+      "name": "ADBE",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.00104588137568357,
+      "deviation_pct_market": 0.104588137568357,
+      "market_value": 492.78,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "BILI",
+      "name": "BILI",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.0006303558760055609,
+      "deviation_pct_market": 0.0630355876005561,
+      "market_value": 297.0,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "TRUMP",
+      "name": "TRUMP",
+      "target_weight_market": 0.0,
+      "current_weight_market": 0.00017773064328857128,
+      "deviation_pct_market": 0.017773064328857127,
+      "market_value": 83.74,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    },
+    {
+      "market": "US",
+      "code": "GOOGL",
+      "name": "GOOGL",
+      "target_weight_market": 0.0,
+      "current_weight_market": 2.3070600579732143e-05,
+      "deviation_pct_market": 0.0023070600579732144,
+      "market_value": 10.87,
+      "tier": "Experimental",
+      "zone_low": 0,
+      "zone_high": 1,
+      "zone_status": "IN_RANGE"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "买点候选",
+      "body": "NVDA NVDA: 在计划买点区间内（180.0-190.0）；SPY SPY: 低于买点区间，考虑分批吸纳（680.0-690.0）",
+      "priority": "中"
+    },
+    {
+      "title": "Bearish Divergence / 看跌背离",
+      "body": "600036 招商银行: 自身涨跌幅 0.66% 强于参考组均值 -4.11%（差 -4.77%）",
+      "priority": "中"
+    },
+    {
+      "title": "止盈/再平衡候选",
+      "body": "510300 沪深300ETF华泰柏瑞: 偏离买点区间较大，可分批止盈/再平衡；520660 港股通央企红利ETF南方: 偏离买点区间较大，可分批止盈/再平衡；513910 港股央企红利ETF: 偏离买点区间较大，可分批止盈/再平衡",
+      "priority": "中"
+    }
+  ],
+  "news": {
+    "A股高股息": [
+      {
+        "title": "“HALO”说的，不就是央企红利策略吗？ - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRU84TkNKazgwUUV6UlVRUklISmZiaDhPY0RTTGN4N0luS0hMMFloMWZHU0luSDdoZlgwcl9TQXRTSF9kWkkwTlg2MTdMb1YyRDNWd1podHNNWXk0dlJKN1U2bDBycUgzVGtWQVRxVDNQUmRDYzd3OXNhS1cyLTFnWVplRTJaeTRYZjlzVDM2YlBzU1o2SVBMX0RXYnN4RVpEWm9NWlRvcHFhTmFBQnlKOU1ibXlwSGZYTGxITnVVV0lTTDR1aERfTUxwRTVvd2hqYjV0ZUpmSnAwQVVlSzl3X1A3d0tDb0tBTy1VQUtQMVhqLUoyVEI5XzlsTzBvdXRrUDlfWTBVLXRrdjV3U2c?oc=5",
+        "pubDate": "Mon, 09 Mar 2026 12:16:03 GMT"
+      },
+      {
+        "title": "HALO交易催化！央企红利ETF华泰柏瑞（561580）连续三个交易日获资金增持 - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0ltUkh1OTZlMEFCd1BraWlsWUdCblVwcm4zeHRfMWs2VUlOVWswQW1feVdYeXdIVlY2YVRiYVRpbGVpeGw1a0lidkxSXzNLeDRaV09ueEgwNDdCbzV4alBXcEFNZzB5Sjd1TWQ2OVZHR1hiQzhCcXkydUtFTEh3M3R2OUhOUDNkaDFzdTdqTjRZRVZsMF84MDViSjVZeEE3UDNDaw?oc=5",
+        "pubDate": "Mon, 09 Mar 2026 05:28:09 GMT"
+      },
+      {
+        "title": "​红利资产行至“估值高坡”：飙涨16%，长线资金仍把股息当锚 - 新京报",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55eGlkbW94dDJoQ2piM2xfTHJOR0lFcVE3ZVlyU1dvcFJ3SFRJeHJlUnltQzY3azRONlB3VkZJYkhGX0RYN3h0dVdsVnU0al8zbVFMNmZFWW43QmdWOVhSN1VB?oc=5",
+        "pubDate": "Wed, 16 Jul 2025 07:00:00 GMT"
+      },
+      {
+        "title": "同为央企红利，港股通央企红利与中证央企红利有何区别？ - 东方财富",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFZZR1htWTBwQzc0N2wyM09vTnJkNWVxMTBnTm9RalB0ZzZRQlpsbS1NWXZ2Ql81RmJVVlFRSHQ2dDB5aW53bjQxYm9raGp0RnNhZGczRzdTbHZpMDNIOHkxc0VhamhvRnhBRGZoVkVzSzB2UVI1OV8ycjNycnpqUHktbFJEWm5xNVBVTXZQbzh5WEp1MzlmMWxtWXlZaC1DcHMzOFp0Z3ltRjRuYjF0TlJnMA?oc=5",
+        "pubDate": "Mon, 22 Sep 2025 07:00:00 GMT"
+      }
+    ],
+    "A股科技": [
+      {
+        "title": "武汉牛股华工科技登顶A股成交额“一哥”，股价惊现141.41元神秘数字，背靠光学工程全国第一高校华中科大，AI光模块龙头今年订单爆了-手机金融界 - 金融界",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sc21GYllzMi1vUGd1UllmRU4yd01JNEkwWU5xclp6bENVbGxTaDZRNENJbUlGbVlZaUZxdm5HUWFlc2xiOTR1T3p5SGl5blNwU1NYWExEcThIdl8xTWw4QUM0UQ?oc=5",
+        "pubDate": "Thu, 12 Mar 2026 12:00:16 GMT"
+      },
+      {
+        "title": "1.6T光模块规模化商用启动！算力龙头猛攻，华宝基金创业板人工智能ETF（159363）涨超3%强势突破！ - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXU4cVJ0dlZrN1ZNcGhBQmJTNVZsYnhzczk1ckNSaDhJUGJnckk2ZTFCa1Z6UGVtWU5MYzcwckMtS0M1RWN6OVRGc0M4YVBwVTYtakpibmFIM1dGTEg1aS1BWTJuRUJaSW1PV2xpdlM3T2w0Um9ZZnBoMUc4R1o5MnYxS0V2QQ?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 11:12:00 GMT"
+      },
+      {
+        "title": "突发3大利好，800G光模块龙头暴涨20%，14个光模块股集体涨停 - 财富号",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN21KbUotdFg0Z0hWOEMzeFFnRkRuYVpwbWVhU2daTjZ6bUdqclI3T0c1VGdIQ0pCT0gxSURaZHp5MlI5bDlJdUE1OEt0V3BvUmdaNkJDbTdCRldnTlpRSXlXSy1USnNwUmhucUtqSEVfYXFFbUJwVE9VX0xKNENYd3ZaMnZ3SDBDdDN4Qlg2VkpnSzZlRzRSdGhEbGJXODRXSGNzemJYbEtoMlZqX1hIOWlKc0VxWnZjYllRVWRfZzZjUjREQklwRXRRUUt6NEE5bGJfWmhERTcwVWtRb0RaWUliaGVMaURpU1Zhc0NqUDliUkpSdUpYWU9WM05vTkg1SHVkdi1zYw?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 02:59:00 GMT"
+      },
+      {
+        "title": "光模块概念股午后再度拉升，同指数规模最大通信ETF华夏（515050）午盘冲高涨超4%，光迅科技直线涨停 - 证券之星",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hYmo3Yzdkdks4QnRFSXdMMDhXbXRYOHI3M0JzVnUzTkxON0lOdVQzM1FXTVJVVy1GNGtwbHRmc2hETVJOaDBOdzNGMmMzbkk3Ykx3bThDRGtBZy12eXpfUA?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 06:14:17 GMT"
+      }
+    ],
+    "A股医药": [
+      {
+        "title": "创新药ETF（515120）开盘跌0.50%，重仓股药明康德跌0.83%，恒瑞医药涨0.00% - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTTAtNnpvNW1EZUx6dHA2REplalhoX0JINTJiTFM4bEY3Q1ZVUlptUHdQQ1pMVnE2OTVpdEk3blJsV3pQdUVkRWNvYThqTkdKNExfcFJXWlZsOE1hRXllYVlYUTlyUkR0RkNxMGpQVWQ2ek11TWRFSQ?oc=5",
+        "pubDate": "Fri, 13 Mar 2026 01:39:45 GMT"
+      },
+      {
+        "title": "出海授权仍是创新药引擎，板块行情有望转向个股 - 证券市场周刊",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsYVFORVFCbTNnaEItV3RFaWlBNkRoZ0JfS3dFaUdGeFNhMTBCR2dVOExIdEgxYjZ4a1QtTXZVT1NKdVBmQl9ZSHkxMHBFMXg4UENacG85X1FPRTN2ZHBCZE1GRzc2QQ?oc=5",
+        "pubDate": "Mon, 09 Mar 2026 06:48:00 GMT"
+      },
+      {
+        "title": "创新药板块走强：荣昌生物10%涨停，开拓药业涨31%，行情能否持续？ - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUVremEwSXBfTndDWGdvblJvVXF5NE9Jc3RBVEc3V0JkeDB0c3kzTWVKUDNVUTJxUGJhaWEtcmMwVmFlXzVnaFdMRjhBRGxFN2Vya1FCNG9yUHlrWHpIbi1EbXFqZ3QxeDlOVERDcjliUExSUzdGVDZaTHk1TGhsWkpINnZGS00?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 12:04:00 GMT"
+      },
+      {
+        "title": "2025年医药生物新股业绩透视：CXO产业景气好转，创新药企“摘U”崎岖，降本增效极致博弈 - 东方财富",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wcVJ3WHhuTzdSUl9TYnhJOFNSb0ZDZzN0eUlGdHB4MjFBZ3JzZWV6aGZ5aTFRbC1Td0l5NlJINzVrLUJWNWNKdVNvam1FdkZXMHZ5UEpwaEZLbkFlSThLYQ?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 12:12:16 GMT"
+      }
+    ],
+    "美股科技": [
+      {
+        "title": "Microsoft 365 Copilot升级AI代理能力 Agent 365将於5月登场 每用户收费15美元 - AASTOCKS.com",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXpaVVl5b1JWNnBmS0ZkemhpcVNVZ18xY2VEYmZfR2FrZUhsSThNM2xXVVJYeWY3VlpIdVlTZ1hwY1hsZERfX1NYSnRnQUdyVTk0bG1SYnpIVGVtdFhHMnBxbTFCcXNBRW10cWtSSEVDWVZZTGJldUdSRVhLeVBMUjlhQ0JnSlNTbXc4?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 03:35:00 GMT"
+      },
+      {
+        "title": "投资人工智能的两种方式（不包括英伟达或微软） - 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjNhalQ2Z0N0X1d5S3g2ZmFSeXQzSzBmdmREMmNDMlg2NXJXdGdWY1dtNUhoVTFqR1VyR1FaMG90TUVLY2JmSGJjcHk4WmthczNUM19iSmNleWtJdEJzdDhvS0szcFVTcUpzNmpOY01yWWpuUEJuWUphVnZ0TEVWMEU3VGpudw?oc=5",
+        "pubDate": "Wed, 25 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "据报Nvidia(NVDA.US)推新型处理器着重AI模型「推理」美股 US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakZVd190Y2V5Y29LaU5kaUUxakotUFo5bXNLR1F2UV9lS3hyV0ZHcmQtOXBCWjdoQlZYdGNndjhlNV9iZWFCR2Nmb2hmMEpmdDF2WFUxRmMwbm9pSHRmaU8wemRfN2FETklNWnV0cmlCMjhLNXExOWxxSllNa0JTOUN3dFd0M1EyNFBJ?oc=5",
+        "pubDate": "Sun, 01 Mar 2026 08:00:00 GMT"
+      },
+      {
+        "title": "OpenAI将推出广告：背后原因何在？你能购买OpenAI股票吗？ - TradingKey",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTmxsSmhqWXp6OUloTDlEN0Y2NnVldnpyeHdKc0sxVEFMU2dCNGhFSG8tLW1sX1FLcjR4Q0JGNlUwd2hBa0xoMVZVUFFjMmY0azhPOG5wNVdyQVVHTDNrcDFqNlFzd1RFcTZfSmdVeGVDZEl6NUh2UDM2YjVmZURDS3IzYTliWThRVERsOUVWRk1qVnpXRm5qaUhEeXZPMDJybi1vcENMd05XWkJ5aGRNTw?oc=5",
+        "pubDate": "Thu, 29 Jan 2026 08:00:00 GMT"
+      }
+    ],
+    "美股宏观": [
+      {
+        "title": "欧元/美元预测：朝着1.1500的关键滑落测试七个月低点| Bitcoinworld发布于币安广场 - Binance",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQkJPVFN0V1gzckhNY28wcVh2aGhYMlgxREpsaVhCU2N1RGU5ZzRTb3FRaHBaUnI2SWZ3TS1JeVlDZXZiOFRBS183MUx0WGVYZG5yQURYZTN3VFRWdVBwUzNxUXVHdmQz?oc=5",
+        "pubDate": "Mon, 09 Mar 2026 04:33:02 GMT"
+      },
+      {
+        "title": "特朗普要“插手”货币政策？美联储理事力挺央行独立性 - Bitget",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14UlBLeVlCWW9UZ1lib3cxMmg2RGk1VFVSV0JHUzBLVHNpa2hYNUJUbmFpSFZfSDFpSVN6Y1dqUExaVDhlZGFZemdCaDZoTFJDVW1TYXV0UGlrZDF2dHfSAWNBVV95cUxNX3BRQUdncm5GdFZNZV85YnZuR1c2OU5jc3U0NUpHMlRJM0FpbEc3Tm1leFpHcDBkblZlNFZTbXIyaTJ0aE9lMUVvTkVqZ0toMGdtRWlyVHA3RC1DT0NHZHFtZ2c?oc=5",
+        "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "欧元/美元飙升：关键德国通胀数据引发乐观反弹，目标1.1800 - Binance",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LTTRnLWN4TGptaTl1RmxhSk5xYXQ0RC1RMEstRmN5blVacEJ2cFVPMF8tYnM5QXl3OEhVdVBEME1YaDI1aDdSbGZxSXBfdXdOc05OWnNzaElnSEhmdnY2dTdWR0xZQl9T?oc=5",
+        "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Canadian Dollar edges lower below 1.3600 as strong US NFP data boosts US Dollar - TMGM",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVNNdVJTMUtwNmVvazZSUmNiUERhUXBZTUU4UTAwMmUyR2h5YVJnb2dIODllVEg5RVBFdmxuaTg5Q0diUHhEY2N5RGpkVlB5U0hnek5TRHdKMFZzWnMtbXBFbHdhN2NZX1hhM1Bxcy1pLXE0VFRBWmlEZGpqdWdQM1c3MHNEMDRueWJyUXJTSUZwbFBfM0JZdzdVOXMzZlc1TUF5ajV0Tjh6QVFNNklidW1OeHR5cWtTWE1aR2V4SmpNc3FfVDJjcWwxbUJ1aTdOQTVwOHo0XzJhS0U1SW5wX2xIY2FwMzc4YXFv?oc=5",
+        "pubDate": "Thu, 12 Feb 2026 08:36:37 GMT"
+      }
+    ],
+    "中国宏观": [
+      {
+        "title": "新华社旗下四大财经媒体看两会丨稳经济、防风险 央行“双支柱”护航高质量发展 - 新华网",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0R6V3dZNzNVMXBRcm1XRFI1RVVmbm4tRlNiMm1ZM1Iza3JuWVp4aFVfWXR1RnRsRWZ4RFItQTg2aGlmN2FneWxIeDRZWlZSTDZvQ1VwTE0tS3l4Zk8zUDNVQTA2SjZPekFjdGt2MlFpcnExcm0zRzlUZnVNX0hCQ2w2QQ?oc=5",
+        "pubDate": "Mon, 09 Mar 2026 12:56:52 GMT"
+      },
+      {
+        "title": "专访全国政协委员、中国宏观经济学会副会长刘尚希：保持经济正常体温着力提升低技能群体劳动能力 - 证券时报",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PVTRLaXpLbk1wNVB4Q0NzZjhLWVFyVTlrU2swVTg0VDF6UkpUODVYazVvMjF5QlFQRWxFeUdmUTVRMktFbVBHWmtSbEMxbjJ6UVk3bVNuclJ5bTNW?oc=5",
+        "pubDate": "Mon, 09 Mar 2026 14:56:00 GMT"
+      },
+      {
+        "title": "全国政协委员、中国宏观经济学会副会长刘尚希：货币政策将更突出“相机抉择” - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFRoZzJ1YmRiNUFQQ1BXZUN6U0ltaGZwY1lKQTl1OGVmUkVPNnRlRDM4X2JYclZ3WUdMS0ZBdFdMZ3F5bG1GUWRfSk9WX28tYVdka2ltREJvRHZ6eHBjbUIwaElCd051Tlp3YmVlVm03Y1BPZG9RZ2cxTE5yUm4yY0VvNDE?oc=5",
+        "pubDate": "Tue, 10 Mar 2026 05:49:47 GMT"
+      },
+      {
+        "title": "余永定：当前宏观经济与政策的几个认识问题 - Sohu",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcHFWMjl3NUR2ODg0eE8tclpmZkZ6WXFwd2x0YjVrVWF1cmJpRTd2TGZ3cW1Id3FCdnRQZkIzWDNDcjlxR1p5Q2l3SjdTMFJBdWtSZTg5d1hMQmpPb1c5YW90Z19ybFNZR2NtWHhtODNIVlhVQV9XN1k5NVNhVHRBTjN6V0JMcDg?oc=5",
+        "pubDate": "Wed, 11 Mar 2026 08:24:56 GMT"
+      }
+    ],
+    "原油与黄金": [
+      {
+        "title": "🚨 资本轮换正在变得真实。 - Binance",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rZjZsa1NjNGFsZUdCWlBIc0pvWmI3T3ptNWh6Y05tWU1JdE5iLVdTTVVJelg1RHlRWGVkZ3M5VkpIdGMtcUdxTkpsajdzV3R1alA5blpVMXBsYS0tUXBLcFlSQW1zZjY2?oc=5",
+        "pubDate": "Tue, 03 Mar 2026 05:24:26 GMT"
+      },
+      {
+        "title": "Crypto Market Macro Report: Oil Hurricane, AI Tsunami, and Bitcoin at a Crossroads - odaily.news",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQ2NacGZvVVpOMjVlMEhkRG1pU3ZNZ19FZW5TMDZ4Y3I1MjBXakRiNk0xMWZxUTNXU2ZSbG9HMHd6RjRRTjVCeGRoNXlzUC01?oc=5",
+        "pubDate": "Wed, 11 Mar 2026 18:55:00 GMT"
+      }
+    ]
+  },
+  "sentiment": {
+    "A股高股息": 56,
+    "A股科技": 62,
+    "A股医药": 50,
+    "美股科技": 50,
+    "美股宏观": 50,
+    "中国宏观": 44,
+    "原油与黄金": 50
+  },
+  "risk_radar": {
+    "single_name": "单票超配风险",
+    "single": 100,
+    "sector_name": "行业集中度风险",
+    "sector": 100,
+    "drawdown_name": "回撤预警风险",
+    "drawdown": 35.0,
+    "note": "风险按中美市场分别计算后取较高值。"
+  },
+  "market_summary": {
+    "CN_value": 9449220.0,
+    "PM_value": 5991611.93,
+    "US_value": 471162.42,
+    "US_value_cny": 3241597.4496,
+    "total_cny": 18682429.3796,
+    "USDCNY": 6.881317,
+    "CN_pct": 82.64895114154899,
+    "US_pct": 17.351048858450998,
+    "fx": {
+      "pair": "USD/CNY",
+      "spot_rate": 6.881317,
+      "nav_rate": 6.88,
+      "nav_rate_date": "2026-03-13",
+      "mode": "DISPLAY_ONLY",
+      "note": {
+        "en": "FX is used for display conversion only.",
+        "zh": "汇率仅用于展示换算，不参与风险计算。"
+      }
+    }
+  },
+  "drawdown_status": {
+    "cn": {
+      "current_drawdown_pct": 0.18,
+      "peak_nav": 15469401.93,
+      "current_nav": 15440831.93,
+      "currency": "CNY"
+    },
+    "us": {
+      "current_drawdown_pct": 0.14,
+      "peak_nav": 471816.4649435799,
+      "current_nav": 471162.42,
+      "currency": "USD"
+    }
+  },
+  "risk_tanks": [
+    {
+      "system": "CN",
+      "dd_target_pct": 15,
+      "dd_current_pct": 0.18,
+      "dd_used_pct": 1.2,
+      "dd_remaining_pct": 14.82,
+      "risk_level": "GREEN",
+      "peak_nav": 15469401.93,
+      "current_nav": 15440831.93,
+      "currency": "CNY"
+    },
+    {
+      "system": "US",
+      "dd_target_pct": 20,
+      "dd_current_pct": 0.14,
+      "dd_used_pct": 0.7,
+      "dd_remaining_pct": 19.86,
+      "risk_level": "GREEN",
+      "peak_nav": 471816.4649435799,
+      "current_nav": 471162.42,
+      "currency": "USD"
+    }
+  ],
+  "us_open_risk": {
+    "target_low": 8,
+    "target_high": 10,
+    "open_risk_amt": 25039.28,
+    "open_risk_pct": 5.31,
+    "status": "IN_RANGE",
+    "us_portfolio_value": 471162.42,
+    "contributors": [
+      {
+        "code": "MSFT",
+        "name": "Microsoft",
+        "qty": 200.0,
+        "cost_price": 474.67,
+        "risk_price": 360.0,
+        "open_risk_amt": 22934.0
+      },
+      {
+        "code": "BRK.B",
+        "name": "Berkshire Hathaway B",
+        "qty": 80.0,
+        "cost_price": 486.25,
+        "risk_price": 460.0,
+        "open_risk_amt": 2100.0
+      },
+      {
+        "code": "TSLA",
+        "name": "Tesla",
+        "qty": 2.0,
+        "cost_price": 302.64,
+        "risk_price": 300.0,
+        "open_risk_amt": 5.28
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "qty": 936.7878,
+        "cost_price": 132.94,
+        "risk_price": 165.0,
+        "open_risk_amt": 0
+      },
+      {
+        "code": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "qty": 111.859852,
+        "cost_price": 547.87,
+        "risk_price": 650.0,
+        "open_risk_amt": 0
+      },
+      {
+        "code": "COST",
+        "name": "Costco",
+        "qty": 63.452226,
+        "cost_price": 844.78,
+        "risk_price": 900.0,
+        "open_risk_amt": 0
+      },
+      {
+        "code": "GOOG",
+        "name": "Alphabet C",
+        "qty": 80.0,
+        "cost_price": 118.94,
+        "risk_price": 260.0,
+        "open_risk_amt": 0
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon",
+        "qty": 20.0,
+        "cost_price": 139.0,
+        "risk_price": 170.0,
+        "open_risk_amt": 0
+      }
+    ]
+  },
+  "execute_list": [
+    {
+      "priority": "P1",
+      "action": "降超配",
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "note": "偏离 +65.3%，建议先卖 180971 股",
+      "done_when": "偏离<=+30%（第一阶段）"
+    },
+    {
+      "priority": "P1",
+      "action": "降超配",
+      "market": "CN",
+      "code": "601398",
+      "name": "工商银行",
+      "note": "偏离 +5.3%",
+      "done_when": "偏离<=+30%（第一阶段）"
+    },
+    {
+      "priority": "P1",
+      "action": "降超配",
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "note": "偏离 +27.5%，建议先卖 197 股",
+      "done_when": "偏离<=+30%（第一阶段）"
+    },
+    {
+      "priority": "P1",
+      "action": "降超配",
+      "market": "US",
+      "code": "GOOG",
+      "name": "GOOG",
+      "note": "偏离 +5.3%",
+      "done_when": "偏离<=+30%（第一阶段）"
+    },
+    {
+      "priority": "P2",
+      "action": "补低配",
+      "market": "CN",
+      "code": "510300",
+      "name": "沪深300ETF",
+      "note": "偏离 -25.8%",
+      "done_when": "进入目标区间下沿以上"
+    },
+    {
+      "priority": "P2",
+      "action": "补低配",
+      "market": "CN",
+      "code": "513910",
+      "name": "港股央企红利ETF",
+      "note": "偏离 -19.4%",
+      "done_when": "进入目标区间下沿以上"
+    },
+    {
+      "priority": "P2",
+      "action": "补低配",
+      "market": "CN",
+      "code": "520660",
+      "name": "港股通央企红利ETF",
+      "note": "偏离 -19.4%",
+      "done_when": "进入目标区间下沿以上"
+    },
+    {
+      "priority": "P2",
+      "action": "补低配",
+      "market": "US",
+      "code": "BRK.B",
+      "name": "Berkshire Hathaway B",
+      "note": "偏离 -17.9%",
+      "done_when": "进入目标区间下沿以上"
+    },
+    {
+      "priority": "P2",
+      "action": "补低配",
+      "market": "US",
+      "code": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "note": "偏离 -15.4%",
+      "done_when": "进入目标区间下沿以上"
+    },
+    {
+      "priority": "P2",
+      "action": "候选买入",
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVDA",
+      "note": "在计划买点区间内（180.0-190.0）"
+    },
+    {
+      "priority": "P2",
+      "action": "候选买入",
+      "market": "US",
+      "code": "SPY",
+      "name": "SPY",
+      "note": "低于买点区间，考虑分批吸纳（680.0-690.0）"
+    }
+  ],
+  "policy_board": [
+    {
+      "theme": "央企红利/高股息",
+      "score": 96,
+      "stance": "偏多",
+      "horizon": "中长",
+      "keywords": "央企/红利",
+      "etf": "520660 港股通央企红利ETF、513910 港股央企红利ETF",
+      "stocks": "600900 长江电力、601088 中国神华、601398 工商银行、601939 建设银行"
+    },
+    {
+      "theme": "科技算力/数字经济",
+      "score": 88,
+      "stance": "偏多",
+      "horizon": "中",
+      "keywords": "算力/AI",
+      "etf": "510300 沪深300ETF",
+      "stocks": "002463 沪电股份、600584 长电科技、300502 新易盛、300308 中际旭创、300394 天孚通信"
+    },
+    {
+      "theme": "创新药/医疗",
+      "score": 88,
+      "stance": "偏多",
+      "horizon": "中长",
+      "keywords": "创新药/医药",
+      "etf": "513120 港股创新药ETF",
+      "stocks": "600276 恒瑞医药、603259 药明康德"
+    },
+    {
+      "theme": "能源资源安全",
+      "score": 40,
+      "stance": "中性",
+      "horizon": "中长",
+      "keywords": "无明显触发",
+      "etf": "510300 沪深300ETF",
+      "stocks": "600938 中国海油、601088 中国神华、601899 紫金矿业、601985 中国核电、600028 中国石化、601006 大秦铁路"
+    },
+    {
+      "theme": "消费与内需",
+      "score": 40,
+      "stance": "中性",
+      "horizon": "中长",
+      "keywords": "无明显触发",
+      "etf": "510300 沪深300ETF",
+      "stocks": "600519 贵州茅台、601888 中国中免、000858 五粮液、600309 万华化学"
+    }
+  ],
+  "us_policy_board": [
+    {
+      "theme": "AI算力与半导体",
+      "score": 82,
+      "stance": "偏多",
+      "horizon": "中",
+      "keywords": "ai/nvidia",
+      "etf": "QQQ Invesco QQQ、SOXX iShares Semiconductor ETF",
+      "stocks": "NVDA NVIDIA、AVGO Broadcom、AMD AMD"
+    },
+    {
+      "theme": "云与平台科技",
+      "score": 47,
+      "stance": "中性",
+      "horizon": "中长",
+      "keywords": "microsoft",
+      "etf": "QQQ Invesco QQQ",
+      "stocks": "MSFT Microsoft、META Meta Platforms、GOOG Alphabet C"
+    },
+    {
+      "theme": "美股核心指数/大盘",
+      "score": 40,
+      "stance": "中性",
+      "horizon": "长",
+      "keywords": "无明显触发",
+      "etf": "SPY SPDR S&P 500 ETF、VOO Vanguard S&P 500 ETF",
+      "stocks": "BRK.B Berkshire Hathaway B"
+    },
+    {
+      "theme": "防守与红利成长",
+      "score": 40,
+      "stance": "中性",
+      "horizon": "长",
+      "keywords": "无明显触发",
+      "etf": "VIG Vanguard Dividend Appreciation、XLU Utilities Select Sector SPDR",
+      "stocks": "JNJ Johnson & Johnson、PG Procter & Gamble"
+    },
+    {
+      "theme": "消费与可选",
+      "score": 40,
+      "stance": "中性",
+      "horizon": "中",
+      "keywords": "无明显触发",
+      "etf": "XLY Consumer Discretionary Select",
+      "stocks": "AMZN Amazon、COST Costco、TSLA Tesla"
+    }
+  ],
+  "us_meta": {
+    "latest_us_date": "2026-03-12",
+    "note": "数据源为日线收盘价（EOD），盘中不会逐秒更新。"
+  },
+  "recommendations_pool": [
+    {
+      "market": "CN",
+      "code": "601006",
+      "name": "大秦铁路",
+      "horizon": "long",
+      "buy_zone": "7.0-7.4",
+      "take_profit": "8.2-8.6",
+      "stop_loss": "6.7",
+      "thesis": "高分红+运输现金流稳定",
+      "priority": "P2"
+    },
+    {
+      "market": "CN",
+      "code": "600028",
+      "name": "中国石化",
+      "horizon": "mid_long",
+      "buy_zone": "6.0-6.4",
+      "take_profit": "7.1-7.5",
+      "stop_loss": "5.7",
+      "thesis": "高股息+油价弹性",
+      "priority": "P2"
+    },
+    {
+      "market": "CN",
+      "code": "600309",
+      "name": "万华化学",
+      "horizon": "mid",
+      "buy_zone": "78-84",
+      "take_profit": "95-102",
+      "stop_loss": "72",
+      "thesis": "化工龙头盈利韧性",
+      "priority": "P3"
+    },
+    {
+      "market": "CN",
+      "code": "000858",
+      "name": "五粮液",
+      "horizon": "mid_long",
+      "buy_zone": "118-128",
+      "take_profit": "145-158",
+      "stop_loss": "110",
+      "thesis": "消费龙头估值修复",
+      "priority": "P3"
+    },
+    {
+      "market": "CN",
+      "code": "601012",
+      "name": "隆基绿能",
+      "horizon": "mid",
+      "buy_zone": "15.5-17.0",
+      "take_profit": "19.5-22.0",
+      "stop_loss": "14.6",
+      "thesis": "光伏景气波动中择时",
+      "priority": "P3"
+    },
+    {
+      "market": "US",
+      "code": "QQQ",
+      "name": "Invesco QQQ",
+      "horizon": "long",
+      "buy_zone": "470-490",
+      "take_profit": "540-580",
+      "stop_loss": "450",
+      "thesis": "科技核心指数配置",
+      "priority": "P2"
+    },
+    {
+      "market": "US",
+      "code": "AVGO",
+      "name": "Broadcom",
+      "horizon": "mid_long",
+      "buy_zone": "1220-1280",
+      "take_profit": "1420-1500",
+      "stop_loss": "1160",
+      "thesis": "AI基础设施高景气",
+      "priority": "P3"
+    },
+    {
+      "market": "US",
+      "code": "META",
+      "name": "Meta Platforms",
+      "horizon": "mid_long",
+      "buy_zone": "510-540",
+      "take_profit": "600-650",
+      "stop_loss": "485",
+      "thesis": "广告+AI变现能力",
+      "priority": "P3"
+    },
+    {
+      "market": "US",
+      "code": "JNJ",
+      "name": "Johnson & Johnson",
+      "horizon": "long",
+      "buy_zone": "146-154",
+      "take_profit": "165-175",
+      "stop_loss": "140",
+      "thesis": "防守现金流与医药配置",
+      "priority": "P2"
+    },
+    {
+      "market": "US",
+      "code": "VIG",
+      "name": "Vanguard Dividend Appreciation",
+      "horizon": "long",
+      "buy_zone": "180-188",
+      "take_profit": "202-214",
+      "stop_loss": "172",
+      "thesis": "红利成长防守增强",
+      "priority": "P2"
+    }
+  ],
+  "trades_summary": {},
+  "portfolio_health": {
+    "health_score": 70,
+    "risk_signals": 0,
+    "overweight_count": 2,
+    "top5": [
+      {
+        "market": "CN",
+        "top5_pct": 94.14
+      },
+      {
+        "market": "US",
+        "top5_pct": 92.17
+      }
+    ],
+    "market_mix": {
+      "CN_value": 9449220.0,
+      "PM_value": 5991611.93,
+      "US_value": 471162.42,
+      "US_value_cny": 3241597.4496,
+      "total_cny": 18682429.3796,
+      "USDCNY": 6.881317,
+      "CN_pct": 82.64895114154899,
+      "US_pct": 17.351048858450998,
+      "fx": {
+        "pair": "USD/CNY",
+        "spot_rate": 6.881317,
+        "nav_rate": 6.88,
+        "nav_rate_date": "2026-03-13",
+        "mode": "DISPLAY_ONLY",
+        "note": {
+          "en": "FX is used for display conversion only.",
+          "zh": "汇率仅用于展示换算，不参与风险计算。"
+        }
+      }
+    }
+  },
+  "health_breakdown": {
+    "total": 68.6,
+    "items": [
+      {
+        "name": "Concentration",
+        "score": 7.9,
+        "reason": "Top5最高94.1%"
+      },
+      {
+        "name": "Drawdown/Volatility",
+        "score": 20,
+        "reason": "按回撤模式卡控"
+      },
+      {
+        "name": "Drift",
+        "score": 14.0,
+        "reason": "目标偏离累计"
+      },
+      {
+        "name": "Diversification",
+        "score": 8.6,
+        "reason": "行业/标的分散度"
+      },
+      {
+        "name": "Discipline",
+        "score": 18,
+        "reason": "纪律冲突1条"
+      }
+    ]
+  },
+  "decision_cards": {
+    "top_risk": "CN 单票集中度过高：600900 长江电力 当前79.8%",
+    "top_action": "P1：降超配 CN 600900 长江电力；完成标准：偏离 +65.3% → +30%以内",
+    "forbidden": "BUY_ZONE 但超配标的禁止加仓：US NVDA"
+  },
+  "hard_thresholds": [
+    {
+      "market": "CN",
+      "metric": "Top3",
+      "code": "TOP3",
+      "name": "600900 长江电力、601398 工商银行、600036 招商银行",
+      "value": 89.16,
+      "threshold": "60",
+      "status": "YELLOW",
+      "deadline": "本周五"
+    },
+    {
+      "market": "CN",
+      "metric": "Top5",
+      "code": "TOP5",
+      "name": "600900 长江电力、601398 工商银行、600036 招商银行、600519 贵州茅台、601939 建设银行",
+      "value": 94.14,
+      "threshold": "80",
+      "status": "RED",
+      "deadline": "T+1启动"
+    },
+    {
+      "market": "CN",
+      "metric": "Single",
+      "code": "600900",
+      "name": "长江电力",
+      "value": 79.79,
+      "threshold": "35/25",
+      "status": "RED",
+      "deadline": "T+1启动",
+      "needed_sell": 4705234.0,
+      "needed_sell_shares": 180970.54
+    },
+    {
+      "market": "US",
+      "metric": "Top3",
+      "code": "TOP3",
+      "name": "NVDA NVIDIA、MSFT Microsoft、SPY SPDR S&P 500 ETF",
+      "value": 70.49,
+      "threshold": "60",
+      "status": "YELLOW",
+      "deadline": "本周五"
+    },
+    {
+      "market": "US",
+      "metric": "Top5",
+      "code": "TOP5",
+      "name": "NVDA NVIDIA、MSFT Microsoft、SPY SPDR S&P 500 ETF、COST Costco、BRK.B Berkshire Hathaway B",
+      "value": 92.17,
+      "threshold": "80",
+      "status": "RED",
+      "deadline": "T+1启动"
+    },
+    {
+      "market": "US",
+      "metric": "Single",
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "value": 38.0,
+      "threshold": "35/25",
+      "status": "RED",
+      "deadline": "T+1启动",
+      "needed_sell": 37715.34,
+      "needed_sell_shares": 197.31
+    }
+  ],
+  "buy_allocator": {
+    "risk_budget_pct": 2,
+    "CN_budget": 0.0,
+    "US_budget": 0.0,
+    "plans": []
+  },
+  "event_calendar": [
+    {
+      "date": "2026-03-13",
+      "market": "CN",
+      "type": "政策",
+      "event": "国常会/监管口径跟踪窗口",
+      "importance": "高"
+    },
+    {
+      "date": "2026-03-14",
+      "market": "US",
+      "type": "宏观",
+      "event": "美联储官员讲话与利率预期跟踪",
+      "importance": "中"
+    },
+    {
+      "date": "2026-03-15",
+      "market": "US",
+      "type": "数据",
+      "event": "通胀/就业相关数据窗口",
+      "importance": "高"
+    },
+    {
+      "date": "2026-03-16",
+      "market": "CN",
+      "type": "产业",
+      "event": "行业政策与央企分红预期跟踪",
+      "importance": "中"
+    },
+    {
+      "date": "2026-03-17",
+      "market": "US",
+      "type": "财报",
+      "event": "科技龙头财报窗口（关注指引）",
+      "importance": "高"
+    }
+  ],
+  "scenario_playbook": [
+    {
+      "scenario": "组合回撤 3%",
+      "action": "暂停追涨，新增仓位仅在买点区间内执行；检查是否出现纪律冲突。"
+    },
+    {
+      "scenario": "组合回撤 5%",
+      "action": "启动防守：减高波动卫星仓 20%-30%，优先保留核心ETF/现金流资产。"
+    },
+    {
+      "scenario": "组合回撤 8%",
+      "action": "进入风险模式：进一步降杠杆与集中度，冻结新开仓，执行硬止损清单。"
+    }
+  ],
+  "event_impact": [
+    {
+      "date": "2026-03-13",
+      "market": "CN",
+      "event": "国常会/监管口径跟踪窗口",
+      "impact": "520660 港股通央企红利ETF；513910 港股央企红利ETF；600900 长江电力；601398 工商银行",
+      "plans": "保守：保持红利/央企底仓；中性：按目标区间再平衡；进攻：政策确认后加仓受益板块"
+    },
+    {
+      "date": "2026-03-14",
+      "market": "US",
+      "event": "美联储官员讲话与利率预期跟踪",
+      "impact": "SPY SPDR S&P 500 ETF；QQQ Invesco QQQ；MSFT Microsoft；NVDA NVIDIA",
+      "plans": "保守：先降高波动卫星仓；中性：不动仓位，仅设警戒线；进攻：事件后确认再加仓"
+    },
+    {
+      "date": "2026-03-15",
+      "market": "US",
+      "event": "通胀/就业相关数据窗口",
+      "impact": "SPY SPDR S&P 500 ETF；QQQ Invesco QQQ；MSFT Microsoft；NVDA NVIDIA",
+      "plans": "保守：先降高波动卫星仓；中性：不动仓位，仅设警戒线；进攻：事件后确认再加仓"
+    },
+    {
+      "date": "2026-03-16",
+      "market": "CN",
+      "event": "行业政策与央企分红预期跟踪",
+      "impact": "510300 沪深300ETF；SPY SPDR S&P 500 ETF",
+      "plans": "保守：降低波动；中性：维持；进攻：确认后加仓"
+    },
+    {
+      "date": "2026-03-17",
+      "market": "US",
+      "event": "科技龙头财报窗口（关注指引）",
+      "impact": "MSFT Microsoft；GOOG Alphabet；AMZN Amazon；NVDA NVIDIA",
+      "plans": "保守：财报前降仓位波动；中性：持仓不动看指引；进攻：超预期后分批跟随"
+    }
+  ],
+  "stock_scores_wide": [
+    {
+      "market": "CN",
+      "code": "601398",
+      "name": "工商银行",
+      "score": 74.0,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "601939",
+      "name": "建设银行",
+      "score": 74.0,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "score": 72.1,
+      "tag": "长"
+    },
+    {
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "score": 71.0,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "601088",
+      "name": "中国神华",
+      "score": 70.0,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "300502",
+      "name": "新易盛",
+      "score": 68.8,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "COST",
+      "name": "Costco",
+      "score": 67.3,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600519",
+      "name": "贵州茅台",
+      "score": 66.8,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "300308",
+      "name": "中际旭创",
+      "score": 66.7,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "002463",
+      "name": "沪电股份",
+      "score": 66.7,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "601985",
+      "name": "中国核电",
+      "score": 66.3,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "GOOGL",
+      "name": "Alphabet A",
+      "score": 66.3,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "GOOG",
+      "name": "Alphabet C",
+      "score": 66.2,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600036",
+      "name": "招商银行",
+      "score": 66.1,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "score": 63.8,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "510300",
+      "name": "沪深300ETF",
+      "score": 63.7,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600584",
+      "name": "长电科技",
+      "score": 62.7,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600938",
+      "name": "中国海油",
+      "score": 61.5,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "520660",
+      "name": "港股通央企红利ETF",
+      "score": 60.6,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "601919",
+      "name": "中远海控",
+      "score": 60.4,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "513910",
+      "name": "港股央企红利ETF",
+      "score": 60.3,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "score": 60.0,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "513120",
+      "name": "港股创新药ETF",
+      "score": 59.8,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "603259",
+      "name": "药明康德",
+      "score": 59.7,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "score": 59.7,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "600886",
+      "name": "国投电力",
+      "score": 57.6,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "QQQ",
+      "name": "Invesco QQQ",
+      "score": 55.7,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "MSFT",
+      "name": "Microsoft",
+      "score": 54.4,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "TSLA",
+      "name": "Tesla",
+      "score": 52.1,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "601899",
+      "name": "紫金矿业",
+      "score": 51.7,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "300394",
+      "name": "天孚通信",
+      "score": 51.5,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "AMZN",
+      "name": "Amazon",
+      "score": 43.2,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "ARKK",
+      "name": "ARK Innovation ETF",
+      "score": 42.0,
+      "tag": "中"
+    }
+  ],
+  "stock_scores_exec": [
+    {
+      "market": "CN",
+      "code": "601398",
+      "name": "工商银行",
+      "score": 74.0,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "601939",
+      "name": "建设银行",
+      "score": 74.0,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "score": 72.1,
+      "tag": "长"
+    },
+    {
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "score": 71.0,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "601088",
+      "name": "中国神华",
+      "score": 70.0,
+      "tag": "长"
+    },
+    {
+      "market": "US",
+      "code": "COST",
+      "name": "Costco",
+      "score": 67.3,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600519",
+      "name": "贵州茅台",
+      "score": 66.8,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "300308",
+      "name": "中际旭创",
+      "score": 66.7,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "601985",
+      "name": "中国核电",
+      "score": 66.3,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "GOOGL",
+      "name": "Alphabet A",
+      "score": 66.3,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "GOOG",
+      "name": "Alphabet C",
+      "score": 66.2,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600036",
+      "name": "招商银行",
+      "score": 66.1,
+      "tag": "中"
+    },
+    {
+      "market": "CN",
+      "code": "600938",
+      "name": "中国海油",
+      "score": 61.5,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "601919",
+      "name": "中远海控",
+      "score": 60.4,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "score": 60.0,
+      "tag": "长"
+    },
+    {
+      "market": "US",
+      "code": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "score": 59.7,
+      "tag": "长"
+    },
+    {
+      "market": "CN",
+      "code": "600886",
+      "name": "国投电力",
+      "score": 57.6,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "QQQ",
+      "name": "Invesco QQQ",
+      "score": 55.7,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "MSFT",
+      "name": "Microsoft",
+      "score": 54.4,
+      "tag": "中"
+    },
+    {
+      "market": "US",
+      "code": "TSLA",
+      "name": "Tesla",
+      "score": 52.1,
+      "tag": "中"
+    }
+  ],
+  "mobile_cards": [
+    {
+      "title": "P1 降超配 | CN 600900 长江电力",
+      "body": "偏离 +65.3%，建议先卖 180971 股"
+    },
+    {
+      "title": "P1 降超配 | CN 601398 工商银行",
+      "body": "偏离 +5.3%"
+    },
+    {
+      "title": "P1 降超配 | US NVDA NVIDIA",
+      "body": "偏离 +27.5%，建议先卖 197 股"
+    }
+  ],
+  "news_relevance": [
+    {
+      "theme": "A股高股息",
+      "title": "“HALO”说的，不就是央企红利策略吗？ - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRU84TkNKazgwUUV6UlVRUklISmZiaDhPY0RTTGN4N0luS0hMMFloMWZHU0luSDdoZlgwcl9TQXRTSF9kWkkwTlg2MTdMb1YyRDNWd1podHNNWXk0dlJKN1U2bDBycUgzVGtWQVRxVDNQUmRDYzd3OXNhS1cyLTFnWVplRTJaeTRYZjlzVDM2YlBzU1o2SVBMX0RXYnN4RVpEWm9NWlRvcHFhTmFBQnlKOU1ibXlwSGZYTGxITnVVV0lTTDR1aERfTUxwRTVvd2hqYjV0ZUpmSnAwQVVlSzl3X1A3d0tDb0tBTy1VQUtQMVhqLUoyVEI5XzlsTzBvdXRrUDlfWTBVLXRrdjV3U2c?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股高股息",
+      "title": "HALO交易催化！央企红利ETF华泰柏瑞（561580）连续三个交易日获资金增持 - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0ltUkh1OTZlMEFCd1BraWlsWUdCblVwcm4zeHRfMWs2VUlOVWswQW1feVdYeXdIVlY2YVRiYVRpbGVpeGw1a0lidkxSXzNLeDRaV09ueEgwNDdCbzV4alBXcEFNZzB5Sjd1TWQ2OVZHR1hiQzhCcXkydUtFTEh3M3R2OUhOUDNkaDFzdTdqTjRZRVZsMF84MDViSjVZeEE3UDNDaw?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股高股息",
+      "title": "​红利资产行至“估值高坡”：飙涨16%，长线资金仍把股息当锚 - 新京报",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55eGlkbW94dDJoQ2piM2xfTHJOR0lFcVE3ZVlyU1dvcFJ3SFRJeHJlUnltQzY3azRONlB3VkZJYkhGX0RYN3h0dVdsVnU0al8zbVFMNmZFWW43QmdWOVhSN1VB?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股高股息",
+      "title": "同为央企红利，港股通央企红利与中证央企红利有何区别？ - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFZZR1htWTBwQzc0N2wyM09vTnJkNWVxMTBnTm9RalB0ZzZRQlpsbS1NWXZ2Ql81RmJVVlFRSHQ2dDB5aW53bjQxYm9raGp0RnNhZGczRzdTbHZpMDNIOHkxc0VhamhvRnhBRGZoVkVzSzB2UVI1OV8ycjNycnpqUHktbFJEWm5xNVBVTXZQbzh5WEp1MzlmMWxtWXlZaC1DcHMzOFp0Z3ltRjRuYjF0TlJnMA?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股科技",
+      "title": "武汉牛股华工科技登顶A股成交额“一哥”，股价惊现141.41元神秘数字，背靠光学工程全国第一高校华中科大，AI光模块龙头今年订单爆了-手机金融界 - 金融界",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sc21GYllzMi1vUGd1UllmRU4yd01JNEkwWU5xclp6bENVbGxTaDZRNENJbUlGbVlZaUZxdm5HUWFlc2xiOTR1T3p5SGl5blNwU1NYWExEcThIdl8xTWw4QUM0UQ?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股科技",
+      "title": "1.6T光模块规模化商用启动！算力龙头猛攻，华宝基金创业板人工智能ETF（159363）涨超3%强势突破！ - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXU4cVJ0dlZrN1ZNcGhBQmJTNVZsYnhzczk1ckNSaDhJUGJnckk2ZTFCa1Z6UGVtWU5MYzcwckMtS0M1RWN6OVRGc0M4YVBwVTYtakpibmFIM1dGTEg1aS1BWTJuRUJaSW1PV2xpdlM3T2w0Um9ZZnBoMUc4R1o5MnYxS0V2QQ?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股科技",
+      "title": "突发3大利好，800G光模块龙头暴涨20%，14个光模块股集体涨停 - 财富号",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN21KbUotdFg0Z0hWOEMzeFFnRkRuYVpwbWVhU2daTjZ6bUdqclI3T0c1VGdIQ0pCT0gxSURaZHp5MlI5bDlJdUE1OEt0V3BvUmdaNkJDbTdCRldnTlpRSXlXSy1USnNwUmhucUtqSEVfYXFFbUJwVE9VX0xKNENYd3ZaMnZ3SDBDdDN4Qlg2VkpnSzZlRzRSdGhEbGJXODRXSGNzemJYbEtoMlZqX1hIOWlKc0VxWnZjYllRVWRfZzZjUjREQklwRXRRUUt6NEE5bGJfWmhERTcwVWtRb0RaWUliaGVMaURpU1Zhc0NqUDliUkpSdUpYWU9WM05vTkg1SHVkdi1zYw?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股科技",
+      "title": "光模块概念股午后再度拉升，同指数规模最大通信ETF华夏（515050）午盘冲高涨超4%，光迅科技直线涨停 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hYmo3Yzdkdks4QnRFSXdMMDhXbXRYOHI3M0JzVnUzTkxON0lOdVQzM1FXTVJVVy1GNGtwbHRmc2hETVJOaDBOdzNGMmMzbkk3Ykx3bThDRGtBZy12eXpfUA?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股医药",
+      "title": "创新药ETF（515120）开盘跌0.50%，重仓股药明康德跌0.83%，恒瑞医药涨0.00% - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTTAtNnpvNW1EZUx6dHA2REplalhoX0JINTJiTFM4bEY3Q1ZVUlptUHdQQ1pMVnE2OTVpdEk3blJsV3pQdUVkRWNvYThqTkdKNExfcFJXWlZsOE1hRXllYVlYUTlyUkR0RkNxMGpQVWQ2ek11TWRFSQ?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股医药",
+      "title": "出海授权仍是创新药引擎，板块行情有望转向个股 - 证券市场周刊",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsYVFORVFCbTNnaEItV3RFaWlBNkRoZ0JfS3dFaUdGeFNhMTBCR2dVOExIdEgxYjZ4a1QtTXZVT1NKdVBmQl9ZSHkxMHBFMXg4UENacG85X1FPRTN2ZHBCZE1GRzc2QQ?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股医药",
+      "title": "创新药板块走强：荣昌生物10%涨停，开拓药业涨31%，行情能否持续？ - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUVremEwSXBfTndDWGdvblJvVXF5NE9Jc3RBVEc3V0JkeDB0c3kzTWVKUDNVUTJxUGJhaWEtcmMwVmFlXzVnaFdMRjhBRGxFN2Vya1FCNG9yUHlrWHpIbi1EbXFqZ3QxeDlOVERDcjliUExSUzdGVDZaTHk1TGhsWkpINnZGS00?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "A股医药",
+      "title": "2025年医药生物新股业绩透视：CXO产业景气好转，创新药企“摘U”崎岖，降本增效极致博弈 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wcVJ3WHhuTzdSUl9TYnhJOFNSb0ZDZzN0eUlGdHB4MjFBZ3JzZWV6aGZ5aTFRbC1Td0l5NlJINzVrLUJWNWNKdVNvam1FdkZXMHZ5UEpwaEZLbkFlSThLYQ?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "美股科技",
+      "title": "Microsoft 365 Copilot升级AI代理能力 Agent 365将於5月登场 每用户收费15美元 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXpaVVl5b1JWNnBmS0ZkemhpcVNVZ18xY2VEYmZfR2FrZUhsSThNM2xXVVJYeWY3VlpIdVlTZ1hwY1hsZERfX1NYSnRnQUdyVTk0bG1SYnpIVGVtdFhHMnBxbTFCcXNBRW10cWtSSEVDWVZZTGJldUdSRVhLeVBMUjlhQ0JnSlNTbXc4?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "美股科技",
+      "title": "投资人工智能的两种方式（不包括英伟达或微软） - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjNhalQ2Z0N0X1d5S3g2ZmFSeXQzSzBmdmREMmNDMlg2NXJXdGdWY1dtNUhoVTFqR1VyR1FaMG90TUVLY2JmSGJjcHk4WmthczNUM19iSmNleWtJdEJzdDhvS0szcFVTcUpzNmpOY01yWWpuUEJuWUphVnZ0TEVWMEU3VGpudw?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "美股科技",
+      "title": "据报Nvidia(NVDA.US)推新型处理器着重AI模型「推理」美股 US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakZVd190Y2V5Y29LaU5kaUUxakotUFo5bXNLR1F2UV9lS3hyV0ZHcmQtOXBCWjdoQlZYdGNndjhlNV9iZWFCR2Nmb2hmMEpmdDF2WFUxRmMwbm9pSHRmaU8wemRfN2FETklNWnV0cmlCMjhLNXExOWxxSllNa0JTOUN3dFd0M1EyNFBJ?oc=5",
+      "relevance": "直接影响持仓"
+    },
+    {
+      "theme": "美股科技",
+      "title": "OpenAI将推出广告：背后原因何在？你能购买OpenAI股票吗？ - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTmxsSmhqWXp6OUloTDlEN0Y2NnVldnpyeHdKc0sxVEFMU2dCNGhFSG8tLW1sX1FLcjR4Q0JGNlUwd2hBa0xoMVZVUFFjMmY0azhPOG5wNVdyQVVHTDNrcDFqNlFzd1RFcTZfSmdVeGVDZEl6NUh2UDM2YjVmZURDS3IzYTliWThRVERsOUVWRk1qVnpXRm5qaUhEeXZPMDJybi1vcENMd05XWkJ5aGRNTw?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "美股宏观",
+      "title": "欧元/美元预测：朝着1.1500的关键滑落测试七个月低点| Bitcoinworld发布于币安广场 - Binance",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQkJPVFN0V1gzckhNY28wcVh2aGhYMlgxREpsaVhCU2N1RGU5ZzRTb3FRaHBaUnI2SWZ3TS1JeVlDZXZiOFRBS183MUx0WGVYZG5yQURYZTN3VFRWdVBwUzNxUXVHdmQz?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "美股宏观",
+      "title": "特朗普要“插手”货币政策？美联储理事力挺央行独立性 - Bitget",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14UlBLeVlCWW9UZ1lib3cxMmg2RGk1VFVSV0JHUzBLVHNpa2hYNUJUbmFpSFZfSDFpSVN6Y1dqUExaVDhlZGFZemdCaDZoTFJDVW1TYXV0UGlrZDF2dHfSAWNBVV95cUxNX3BRQUdncm5GdFZNZV85YnZuR1c2OU5jc3U0NUpHMlRJM0FpbEc3Tm1leFpHcDBkblZlNFZTbXIyaTJ0aE9lMUVvTkVqZ0toMGdtRWlyVHA3RC1DT0NHZHFtZ2c?oc=5",
+      "relevance": "影响仓位规则"
+    },
+    {
+      "theme": "美股宏观",
+      "title": "欧元/美元飙升：关键德国通胀数据引发乐观反弹，目标1.1800 - Binance",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LTTRnLWN4TGptaTl1RmxhSk5xYXQ0RC1RMEstRmN5blVacEJ2cFVPMF8tYnM5QXl3OEhVdVBEME1YaDI1aDdSbGZxSXBfdXdOc05OWnNzaElnSEhmdnY2dTdWR0xZQl9T?oc=5",
+      "relevance": "影响仓位规则"
+    },
+    {
+      "theme": "美股宏观",
+      "title": "Canadian Dollar edges lower below 1.3600 as strong US NFP data boosts US Dollar - TMGM",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVNNdVJTMUtwNmVvazZSUmNiUERhUXBZTUU4UTAwMmUyR2h5YVJnb2dIODllVEg5RVBFdmxuaTg5Q0diUHhEY2N5RGpkVlB5U0hnek5TRHdKMFZzWnMtbXBFbHdhN2NZX1hhM1Bxcy1pLXE0VFRBWmlEZGpqdWdQM1c3MHNEMDRueWJyUXJTSUZwbFBfM0JZdzdVOXMzZlc1TUF5ajV0Tjh6QVFNNklidW1OeHR5cWtTWE1aR2V4SmpNc3FfVDJjcWwxbUJ1aTdOQTVwOHo0XzJhS0U1SW5wX2xIY2FwMzc4YXFv?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "中国宏观",
+      "title": "新华社旗下四大财经媒体看两会丨稳经济、防风险 央行“双支柱”护航高质量发展 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0R6V3dZNzNVMXBRcm1XRFI1RVVmbm4tRlNiMm1ZM1Iza3JuWVp4aFVfWXR1RnRsRWZ4RFItQTg2aGlmN2FneWxIeDRZWlZSTDZvQ1VwTE0tS3l4Zk8zUDNVQTA2SjZPekFjdGt2MlFpcnExcm0zRzlUZnVNX0hCQ2w2QQ?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "中国宏观",
+      "title": "专访全国政协委员、中国宏观经济学会副会长刘尚希：保持经济正常体温着力提升低技能群体劳动能力 - 证券时报",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PVTRLaXpLbk1wNVB4Q0NzZjhLWVFyVTlrU2swVTg0VDF6UkpUODVYazVvMjF5QlFQRWxFeUdmUTVRMktFbVBHWmtSbEMxbjJ6UVk3bVNuclJ5bTNW?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "中国宏观",
+      "title": "全国政协委员、中国宏观经济学会副会长刘尚希：货币政策将更突出“相机抉择” - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFRoZzJ1YmRiNUFQQ1BXZUN6U0ltaGZwY1lKQTl1OGVmUkVPNnRlRDM4X2JYclZ3WUdMS0ZBdFdMZ3F5bG1GUWRfSk9WX28tYVdka2ltREJvRHZ6eHBjbUIwaElCd051Tlp3YmVlVm03Y1BPZG9RZ2cxTE5yUm4yY0VvNDE?oc=5",
+      "relevance": "影响仓位规则"
+    },
+    {
+      "theme": "中国宏观",
+      "title": "余永定：当前宏观经济与政策的几个认识问题 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcHFWMjl3NUR2ODg0eE8tclpmZkZ6WXFwd2x0YjVrVWF1cmJpRTd2TGZ3cW1Id3FCdnRQZkIzWDNDcjlxR1p5Q2l3SjdTMFJBdWtSZTg5d1hMQmpPb1c5YW90Z19ybFNZR2NtWHhtODNIVlhVQV9XN1k5NVNhVHRBTjN6V0JMcDg?oc=5",
+      "relevance": "影响仓位规则"
+    },
+    {
+      "theme": "原油与黄金",
+      "title": "🚨 资本轮换正在变得真实。 - Binance",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rZjZsa1NjNGFsZUdCWlBIc0pvWmI3T3ptNWh6Y05tWU1JdE5iLVdTTVVJelg1RHlRWGVkZ3M5VkpIdGMtcUdxTkpsajdzV3R1alA5blpVMXBsYS0tUXBLcFlSQW1zZjY2?oc=5",
+      "relevance": "宏观观察"
+    },
+    {
+      "theme": "原油与黄金",
+      "title": "Crypto Market Macro Report: Oil Hurricane, AI Tsunami, and Bitcoin at a Crossroads - odaily.news",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQ2NacGZvVVpOMjVlMEhkRG1pU3ZNZ19FZW5TMDZ4Y3I1MjBXakRiNk0xMWZxUTNXU2ZSbG9HMHd6RjRRTjVCeGRoNXlzUC01?oc=5",
+      "relevance": "宏观观察"
+    }
+  ],
+  "holdings_view": [
+    {
+      "market": "CN",
+      "code": "600900",
+      "name": "长江电力",
+      "quantity": 290000.0,
+      "price": 27.42,
+      "cost_price": 28.318,
+      "market_value": 7951800.000000001,
+      "cost_amount": 8212220.0,
+      "unrealized_pnl": -260419.99999999907,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "601398",
+      "name": "工商银行",
+      "quantity": 70000.0,
+      "price": 7.2,
+      "cost_price": 7.283,
+      "market_value": 504000.0,
+      "cost_amount": 509810.0,
+      "unrealized_pnl": -5810.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "600519",
+      "name": "贵州茅台",
+      "quantity": 200.0,
+      "price": 1413.64,
+      "cost_price": 408.152,
+      "market_value": 282728.0,
+      "cost_amount": 81630.4,
+      "unrealized_pnl": 201097.6,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "601939",
+      "name": "建设银行",
+      "quantity": 20000.0,
+      "price": 9.15,
+      "cost_price": 8.737,
+      "market_value": 183000.0,
+      "cost_amount": 174740.0,
+      "unrealized_pnl": 8260.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "300308",
+      "name": "中际旭创",
+      "quantity": 300.0,
+      "price": 542.02,
+      "cost_price": 542.055,
+      "market_value": 162606.0,
+      "cost_amount": 162616.49999999997,
+      "unrealized_pnl": -10.499999999970896,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "601919",
+      "name": "中远海控",
+      "quantity": 10000.0,
+      "price": 15.78,
+      "cost_price": 14.465,
+      "market_value": 157800.0,
+      "cost_amount": 144650.0,
+      "unrealized_pnl": 13150.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "601088",
+      "name": "中国神华",
+      "quantity": 2000.0,
+      "price": 48.92,
+      "cost_price": 1.543,
+      "market_value": 97840.0,
+      "cost_amount": 3086.0,
+      "unrealized_pnl": 94754.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "600938",
+      "name": "中国海油",
+      "quantity": 2000.0,
+      "price": 42.0,
+      "cost_price": 6.359,
+      "market_value": 84000.0,
+      "cost_amount": 12718.0,
+      "unrealized_pnl": 71282.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "513130",
+      "name": "恒生科技ETF",
+      "quantity": 70000.0,
+      "price": 6.33,
+      "cost_price": 0.693,
+      "market_value": 443100.0,
+      "cost_amount": 48510.0,
+      "unrealized_pnl": 394590.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "600886",
+      "name": "国投电力",
+      "quantity": 2000.0,
+      "price": 14.78,
+      "cost_price": 12.595,
+      "market_value": 29560.0,
+      "cost_amount": 25190.0,
+      "unrealized_pnl": 4370.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "601985",
+      "name": "中国核电",
+      "quantity": 3000.0,
+      "price": 9.24,
+      "cost_price": 9.102,
+      "market_value": 27720.0,
+      "cost_amount": 27306.0,
+      "unrealized_pnl": 414.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "CN",
+      "code": "600036",
+      "name": "招商银行",
+      "quantity": 10000.0,
+      "price": 39.76,
+      "cost_price": 37.7241,
+      "market_value": 397600.0,
+      "cost_amount": 377241.0,
+      "unrealized_pnl": 20359.0,
+      "valuation_source": "LIVE_QUOTE"
+    },
+    {
+      "market": "US",
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "quantity": 936.7878,
+      "price": 191.14688513236405,
+      "cost_price": 132.94,
+      "market_value": 179064.07,
+      "cost_amount": 124536.570132,
+      "unrealized_pnl": 54527.49986800001,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "quantity": 111.859852,
+      "price": 681.8276498345447,
+      "cost_price": 547.87,
+      "market_value": 76269.14,
+      "cost_amount": 61284.65711524,
+      "unrealized_pnl": 14984.48288476,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "MSFT",
+      "name": "Microsoft",
+      "quantity": 200.0,
+      "price": 383.852,
+      "cost_price": 474.67,
+      "market_value": 76770.4,
+      "cost_amount": 94934.0,
+      "unrealized_pnl": -18163.600000000006,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "COST",
+      "name": "Costco",
+      "quantity": 63.452226,
+      "price": 985.6448534997022,
+      "cost_price": 844.78,
+      "market_value": 62541.36,
+      "cost_amount": 53603.17148028,
+      "unrealized_pnl": 8938.188519720003,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "BRK.B",
+      "name": "Berkshire Hathaway B",
+      "quantity": 80.0,
+      "price": 495.325,
+      "cost_price": 486.25,
+      "market_value": 39626.0,
+      "cost_amount": 38900.0,
+      "unrealized_pnl": 726.0,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "GOOG",
+      "name": "Alphabet C",
+      "quantity": 80.0,
+      "price": 311.46500000000003,
+      "cost_price": 118.94,
+      "market_value": 24917.2,
+      "cost_amount": 9515.2,
+      "unrealized_pnl": 15402.0,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "AMZN",
+      "name": "Amazon",
+      "quantity": 20.0,
+      "price": 204.89000000000001,
+      "cost_price": 139.0,
+      "market_value": 4097.8,
+      "cost_amount": 2780.0,
+      "unrealized_pnl": 1317.8000000000002,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "ARKK",
+      "name": "ARK Innovation ETF",
+      "quantity": 30.994481,
+      "price": 69.61497435624104,
+      "cost_price": 101.84,
+      "market_value": 2157.68,
+      "cost_amount": 3156.47794504,
+      "unrealized_pnl": -998.7979450400003,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "BABA",
+      "name": "Alibaba",
+      "quantity": 10.550662,
+      "price": 152.92974033288147,
+      "cost_price": 168.42,
+      "market_value": 1613.51,
+      "cost_amount": 1776.94249404,
+      "unrealized_pnl": -163.43249403999994,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "TSLA",
+      "name": "Tesla",
+      "quantity": 2.0,
+      "price": 396.465,
+      "cost_price": 302.64,
+      "market_value": 792.93,
+      "cost_amount": 605.28,
+      "unrealized_pnl": 187.64999999999998,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "BIDU",
+      "name": "Baidu",
+      "quantity": 5.0,
+      "price": 133.72,
+      "cost_price": 212.96,
+      "market_value": 668.6,
+      "cost_amount": 1064.8,
+      "unrealized_pnl": -396.19999999999993,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "quantity": 1.0,
+      "price": 627.34,
+      "cost_price": 620.12,
+      "market_value": 627.34,
+      "cost_amount": 620.12,
+      "unrealized_pnl": 7.220000000000027,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "ARKW",
+      "name": "ARK Next Generation Internet ETF",
+      "quantity": 5.078324,
+      "price": 118.74980800752373,
+      "cost_price": 130.21,
+      "market_value": 603.05,
+      "cost_amount": 661.2485680400001,
+      "unrealized_pnl": -58.19856804000017,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "PDD",
+      "name": "PDD Holdings",
+      "quantity": 5.0,
+      "price": 105.79,
+      "cost_price": 157.9,
+      "market_value": 528.95,
+      "cost_amount": 789.5,
+      "unrealized_pnl": -260.54999999999995,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "ADBE",
+      "name": "Adobe",
+      "quantity": 2.0,
+      "price": 246.39,
+      "cost_price": 464.28,
+      "market_value": 492.78,
+      "cost_amount": 928.56,
+      "unrealized_pnl": -435.78,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "BILI",
+      "name": "Bilibili",
+      "quantity": 10.0,
+      "price": 29.7,
+      "cost_price": 95.76,
+      "market_value": 297.0,
+      "cost_amount": 957.6,
+      "unrealized_pnl": -660.6,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "TRUMP",
+      "name": "DJT/Trump Media",
+      "quantity": 25.4524,
+      "price": 3.290063019597366,
+      "cost_price": 62.88,
+      "market_value": 83.74,
+      "cost_amount": 1600.446912,
+      "unrealized_pnl": -1516.706912,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    },
+    {
+      "market": "US",
+      "code": "GOOGL",
+      "name": "Alphabet A",
+      "quantity": 0.034902,
+      "price": 311.4434702882356,
+      "cost_price": 165.32,
+      "market_value": 10.87,
+      "cost_amount": 5.76999864,
+      "unrealized_pnl": 5.100001359999999,
+      "valuation_source": "ACCOUNT_VALUE_PRIORITY"
+    }
+  ],
+  "cross_market_mapping": {
+    "version": "2026-03-10",
+    "items": [
+      {
+        "market": "CN",
+        "code": "600938",
+        "name": "中国海油",
+        "sector": "能源",
+        "theme": [
+          "石油",
+          "高股息",
+          "资源"
+        ],
+        "primary_lead_indicator": {
+          "market": "CMDTY",
+          "code": "WTI",
+          "name": "WTI Crude Oil"
+        },
+        "references": [
+          {
+            "ref_market": "CMDTY",
+            "ref_code": "WTI",
+            "ref_name": "WTI Crude Oil",
+            "ref_type": "future",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 1.0,
+            "why": "WTI is a direct price driver for upstream oil earnings."
+          },
+          {
+            "ref_market": "CMDTY",
+            "ref_code": "BRENT",
+            "ref_name": "Brent Crude Oil",
+            "ref_type": "future",
+            "relation_type": "upstream",
+            "priority": 1,
+            "weight": 0.95,
+            "why": "Brent helps confirm global crude price trend."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XOM",
+            "ref_name": "Exxon Mobil",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.85,
+            "why": "Global oil major; useful US-session peer signal."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "CVX",
+            "ref_name": "Chevron",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.82,
+            "why": "Large integrated oil peer."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "COP",
+            "ref_name": "ConocoPhillips",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.72,
+            "why": "Upstream-heavy peer; helpful for exploration/production tone."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLE",
+            "ref_name": "Energy Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.78,
+            "why": "Quick sector basket view for US energy stocks."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "OIH",
+            "ref_name": "VanEck Oil Services ETF",
+            "ref_type": "etf",
+            "relation_type": "sentiment_proxy",
+            "priority": 3,
+            "weight": 0.35,
+            "why": "Useful for oil-service sentiment spillover."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "601088",
+        "name": "中国神华",
+        "sector": "能源",
+        "theme": [
+          "煤炭",
+          "高股息",
+          "电力燃料"
+        ],
+        "primary_lead_indicator": {
+          "market": "CMDTY",
+          "code": "NEWC_COAL",
+          "name": "Newcastle Coal"
+        },
+        "references": [
+          {
+            "ref_market": "CMDTY",
+            "ref_code": "NEWC_COAL",
+            "ref_name": "Newcastle Coal",
+            "ref_type": "commodity",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.92,
+            "why": "Coal price is a core profit driver for coal miners."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BTU",
+            "ref_name": "Peabody Energy",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.55,
+            "why": "US coal peer for sentiment reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLE",
+            "ref_name": "Energy Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "sentiment_proxy",
+            "priority": 3,
+            "weight": 0.3,
+            "why": "Broad energy mood indicator."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "600900",
+        "name": "长江电力",
+        "sector": "公用事业",
+        "theme": [
+          "水电",
+          "防守",
+          "红利"
+        ],
+        "primary_lead_indicator": {
+          "market": "CN",
+          "code": "600886",
+          "name": "国投电力"
+        },
+        "references": [
+          {
+            "ref_market": "CN",
+            "ref_code": "600886",
+            "ref_name": "国投电力",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.72,
+            "why": "Domestic utility peer for valuation comparison."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "601985",
+            "ref_name": "中国核电",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.58,
+            "why": "Another defensive utility-style holding."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "NEE",
+            "ref_name": "NextEra Energy",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.52,
+            "why": "US utility peer."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLU",
+            "ref_name": "Utilities Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.48,
+            "why": "Broad utility sector reference."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CN10Y",
+            "ref_name": "China 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.75,
+            "why": "High-dividend utilities are sensitive to yield comparison and bond-like valuation."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "600886",
+        "name": "国投电力",
+        "sector": "公用事业",
+        "theme": [
+          "电力",
+          "红利",
+          "防守"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "CN10Y",
+          "name": "China 10Y Yield"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CN10Y",
+            "ref_name": "China 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.75,
+            "why": "Dividend utilities trade partly against bond yield moves."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600900",
+            "ref_name": "长江电力",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.7,
+            "why": "Closest domestic utility peer."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLU",
+            "ref_name": "Utilities Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.45,
+            "why": "Broad utility sector mood reference."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "601985",
+        "name": "中国核电",
+        "sector": "公用事业",
+        "theme": [
+          "核电",
+          "防守",
+          "公用事业"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "XLU",
+          "name": "Utilities Select Sector SPDR"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "XLU",
+            "ref_name": "Utilities Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.42,
+            "why": "Broad utilities reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600900",
+            "ref_name": "长江电力",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.62,
+            "why": "Domestic defensive utility comparison."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CN10Y",
+            "ref_name": "China 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 2,
+            "weight": 0.5,
+            "why": "Yield-sensitive defensive style reference."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "601398",
+        "name": "工商银行",
+        "sector": "银行",
+        "theme": [
+          "银行",
+          "高股息",
+          "利率"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "CN10Y",
+          "name": "China 10Y Yield"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CN10Y",
+            "ref_name": "China 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.88,
+            "why": "Bank valuation and NIM expectations are linked to rate expectations."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600036",
+            "ref_name": "招商银行",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.72,
+            "why": "Important domestic bank benchmark."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLF",
+            "ref_name": "Financial Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.4,
+            "why": "Broad financial sector mood reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "JPM",
+            "ref_name": "JPMorgan",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 3,
+            "weight": 0.3,
+            "why": "Global bank leadership sentiment reference."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "601939",
+        "name": "建设银行",
+        "sector": "银行",
+        "theme": [
+          "银行",
+          "高股息",
+          "利率"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "CN10Y",
+          "name": "China 10Y Yield"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CN10Y",
+            "ref_name": "China 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.86,
+            "why": "Rate expectations matter for bank earnings and style rotation."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600036",
+            "ref_name": "招商银行",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.68,
+            "why": "Domestic bank benchmark."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLF",
+            "ref_name": "Financial Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.38,
+            "why": "Global financial sector sentiment reference."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "600036",
+        "name": "招商银行",
+        "sector": "银行",
+        "theme": [
+          "银行",
+          "零售银行",
+          "高质量"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "CN10Y",
+          "name": "China 10Y Yield"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CN10Y",
+            "ref_name": "China 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.85,
+            "why": "Rates and macro expectations affect bank rerating."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "JPM",
+            "ref_name": "JPMorgan",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.42,
+            "why": "High-quality bank benchmark from US."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLF",
+            "ref_name": "Financial Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.36,
+            "why": "Sector mood reference."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "600519",
+        "name": "贵州茅台",
+        "sector": "消费",
+        "theme": [
+          "白酒",
+          "消费龙头",
+          "品牌"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "CSI_CONSUMER",
+          "name": "China Consumer Index"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "CSI_CONSUMER",
+            "ref_name": "China Consumer Index",
+            "ref_type": "index",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.78,
+            "why": "Best broad style reference for premium consumer demand."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "COST",
+            "ref_name": "Costco",
+            "ref_type": "stock",
+            "relation_type": "sentiment_proxy",
+            "priority": 2,
+            "weight": 0.25,
+            "why": "High-quality consumer leader sentiment reference, not a direct peer."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "XLP",
+            "ref_name": "Consumer Staples Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.35,
+            "why": "Global staples mood reference."
+          },
+          {
+            "ref_market": "FX",
+            "ref_code": "USDCNY",
+            "ref_name": "USD/CNY",
+            "ref_type": "fx",
+            "relation_type": "macro_factor",
+            "priority": 3,
+            "weight": 0.18,
+            "why": "Useful for foreign-flow and macro mood context."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "601919",
+        "name": "中远海控",
+        "sector": "航运",
+        "theme": [
+          "集运",
+          "周期",
+          "运价"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "SCFI",
+          "name": "Shanghai Containerized Freight Index"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "SCFI",
+            "ref_name": "Shanghai Containerized Freight Index",
+            "ref_type": "index",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 1.0,
+            "why": "Container freight rates are the main earnings driver."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "ZIM",
+            "ref_name": "ZIM Integrated Shipping",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.55,
+            "why": "US-listed shipping peer for market sentiment."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BDRY",
+            "ref_name": "Breakwave Dry Bulk Shipping ETF",
+            "ref_type": "etf",
+            "relation_type": "sentiment_proxy",
+            "priority": 3,
+            "weight": 0.25,
+            "why": "Shipping-related ETF signal, though not container-pure."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "DXY",
+            "ref_name": "US Dollar Index",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 3,
+            "weight": 0.15,
+            "why": "Global trade tone and commodity flow context."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "300308",
+        "name": "中际旭创",
+        "sector": "光模块",
+        "theme": [
+          "AI",
+          "光模块",
+          "算力链"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "NVDA",
+          "name": "NVIDIA"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "NVDA",
+            "ref_name": "NVIDIA",
+            "ref_type": "stock",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 1.0,
+            "why": "AI capex and GPU demand strongly influence optical interconnect demand sentiment."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "SMCI",
+            "ref_name": "Super Micro Computer",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 2,
+            "weight": 0.52,
+            "why": "Server demand and AI system build-out proxy."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "ANET",
+            "ref_name": "Arista Networks",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.46,
+            "why": "High-speed networking demand reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "SOXX",
+            "ref_name": "iShares Semiconductor ETF",
+            "ref_type": "etf",
+            "relation_type": "sentiment_proxy",
+            "priority": 2,
+            "weight": 0.42,
+            "why": "Broad AI/semiconductor mood reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "300502",
+            "ref_name": "新易盛",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.72,
+            "why": "Closest domestic optical peer."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "300394",
+            "ref_name": "天孚通信",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.66,
+            "why": "Domestic optical component peer."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "002463",
+            "ref_name": "沪电股份",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 3,
+            "weight": 0.28,
+            "why": "AI networking hardware chain spillover reference."
+          }
+        ]
+      },
+      {
+        "market": "CN",
+        "code": "513130",
+        "name": "恒生科技ETF",
+        "sector": "科技ETF",
+        "theme": [
+          "港股科技",
+          "中概",
+          "互联网"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "KWEB",
+          "name": "KraneShares CSI China Internet ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "KWEB",
+            "ref_name": "KraneShares CSI China Internet ETF",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.9,
+            "why": "Best US-session China internet proxy."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BABA",
+            "ref_name": "Alibaba",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 1,
+            "weight": 0.75,
+            "why": "Core China internet bellwether."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BIDU",
+            "ref_name": "Baidu",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.46,
+            "why": "Major China ADR tech signal."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "PDD",
+            "ref_name": "PDD Holdings",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.44,
+            "why": "China platform/e-commerce ADR signal."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BILI",
+            "ref_name": "Bilibili",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 3,
+            "weight": 0.22,
+            "why": "Higher-beta China tech sentiment reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "sector": "科技",
+        "theme": [
+          "AI",
+          "半导体",
+          "算力"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "SOXX",
+          "name": "iShares Semiconductor ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "SOXX",
+            "ref_name": "iShares Semiconductor ETF",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.8,
+            "why": "Broad semiconductor sector confirmation."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "300308",
+            "ref_name": "中际旭创",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 1,
+            "weight": 0.72,
+            "why": "China optical interconnect beneficiary of AI capex."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "300502",
+            "ref_name": "新易盛",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 1,
+            "weight": 0.68,
+            "why": "Another optical beneficiary in A-share market."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "300394",
+            "ref_name": "天孚通信",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 1,
+            "weight": 0.62,
+            "why": "Optical component chain beneficiary."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "002463",
+            "ref_name": "沪电股份",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 2,
+            "weight": 0.42,
+            "why": "AI server PCB demand spillover."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600584",
+            "ref_name": "长电科技",
+            "ref_type": "stock",
+            "relation_type": "sentiment_proxy",
+            "priority": 3,
+            "weight": 0.25,
+            "why": "China semiconductor packaging sentiment reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "MSFT",
+        "name": "Microsoft",
+        "sector": "科技",
+        "theme": [
+          "云计算",
+          "AI",
+          "软件"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "QQQ",
+          "name": "Invesco QQQ Trust"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.58,
+            "why": "Mega-cap tech benchmark."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "NVDA",
+            "ref_name": "NVIDIA",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 2,
+            "weight": 0.32,
+            "why": "AI capex ecosystem linkage."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "301165",
+            "ref_name": "锐捷网络",
+            "ref_type": "stock",
+            "relation_type": "proxy",
+            "priority": 3,
+            "weight": 0.12,
+            "why": "Enterprise IT/networking spillover reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "sector": "宽基",
+        "theme": [
+          "美股大盘",
+          "风险偏好"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "SPX",
+          "name": "S&P 500 Index"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "SPX",
+            "ref_name": "S&P 500 Index",
+            "ref_type": "index",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.9,
+            "why": "Primary broad-market reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "510300",
+            "ref_name": "沪深300ETF",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 2,
+            "weight": 0.28,
+            "why": "Broad China market comparison reference."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "DXY",
+            "ref_name": "US Dollar Index",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 3,
+            "weight": 0.12,
+            "why": "Useful macro risk-on/risk-off reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "VOO",
+        "name": "Vanguard S&P 500 ETF",
+        "sector": "宽基",
+        "theme": [
+          "美股大盘",
+          "宽基"
+        ],
+        "primary_lead_indicator": {
+          "market": "INDEX",
+          "code": "SPX",
+          "name": "S&P 500 Index"
+        },
+        "references": [
+          {
+            "ref_market": "INDEX",
+            "ref_code": "SPX",
+            "ref_name": "S&P 500 Index",
+            "ref_type": "index",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.9,
+            "why": "Primary benchmark."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "510300",
+            "ref_name": "沪深300ETF",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 2,
+            "weight": 0.25,
+            "why": "Broad China market comparison."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "BRK.B",
+        "name": "Berkshire Hathaway B",
+        "sector": "综合",
+        "theme": [
+          "防守",
+          "保险",
+          "综合控股"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "XLF",
+          "name": "Financial Select Sector SPDR"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "XLF",
+            "ref_name": "Financial Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.46,
+            "why": "Financial sector and value-style reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "SPY",
+            "ref_name": "SPDR S&P 500 ETF",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.35,
+            "why": "Broad market beta reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600036",
+            "ref_name": "招商银行",
+            "ref_type": "stock",
+            "relation_type": "sentiment_proxy",
+            "priority": 3,
+            "weight": 0.12,
+            "why": "Not a direct peer, but quality financial style comparison."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "COST",
+        "name": "Costco",
+        "sector": "消费",
+        "theme": [
+          "消费",
+          "零售",
+          "防守成长"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "XLP",
+          "name": "Consumer Staples Select Sector SPDR"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "XLP",
+            "ref_name": "Consumer Staples Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.42,
+            "why": "Staples/defensive consumption style reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "600519",
+            "ref_name": "贵州茅台",
+            "ref_type": "stock",
+            "relation_type": "sentiment_proxy",
+            "priority": 3,
+            "weight": 0.14,
+            "why": "Not a direct peer; premium consumer leadership comparison only."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "US10Y",
+            "ref_name": "US 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 2,
+            "weight": 0.25,
+            "why": "Defensive growth valuation is rate sensitive."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "GOOG",
+        "name": "Alphabet C",
+        "sector": "科技",
+        "theme": [
+          "互联网",
+          "广告",
+          "AI"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "QQQ",
+          "name": "Invesco QQQ Trust"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.55,
+            "why": "Mega-cap tech benchmark."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "KWEB",
+            "ref_name": "KraneShares CSI China Internet ETF",
+            "ref_type": "etf",
+            "relation_type": "cross_market_peer",
+            "priority": 3,
+            "weight": 0.16,
+            "why": "Broad China internet comparison."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "GOOGL",
+        "name": "Alphabet A",
+        "sector": "科技",
+        "theme": [
+          "互联网",
+          "广告",
+          "AI"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "QQQ",
+          "name": "Invesco QQQ Trust"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.55,
+            "why": "Mega-cap tech benchmark."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "AMZN",
+        "name": "Amazon",
+        "sector": "消费科技",
+        "theme": [
+          "电商",
+          "云",
+          "消费科技"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "XLY",
+          "name": "Consumer Discretionary Select Sector SPDR"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "XLY",
+            "ref_name": "Consumer Discretionary Select Sector SPDR",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.44,
+            "why": "Consumer discretionary and mega-cap retail benchmark."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.32,
+            "why": "Mega-cap tech mood reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "PDD",
+            "ref_name": "PDD Holdings",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 3,
+            "weight": 0.14,
+            "why": "Platform/e-commerce comparison only."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "TSLA",
+        "name": "Tesla",
+        "sector": "汽车科技",
+        "theme": [
+          "电动车",
+          "电池",
+          "高波动"
+        ],
+        "primary_lead_indicator": {
+          "market": "CMDTY",
+          "code": "LITHIUM",
+          "name": "Lithium Basket"
+        },
+        "references": [
+          {
+            "ref_market": "CMDTY",
+            "ref_code": "LITHIUM",
+            "ref_name": "Lithium Basket",
+            "ref_type": "commodity",
+            "relation_type": "upstream",
+            "priority": 2,
+            "weight": 0.28,
+            "why": "Battery material cycle reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "LIT",
+            "ref_name": "Global X Lithium & Battery Tech ETF",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 1,
+            "weight": 0.5,
+            "why": "Battery chain basket reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "300750",
+            "ref_name": "宁德时代",
+            "ref_type": "stock",
+            "relation_type": "downstream",
+            "priority": 1,
+            "weight": 0.52,
+            "why": "Major China battery chain link; add later if held or watched."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "002594",
+            "ref_name": "比亚迪",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 2,
+            "weight": 0.44,
+            "why": "China EV leader comparison; add later if watched."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "ARKK",
+        "name": "ARK Innovation ETF",
+        "sector": "成长",
+        "theme": [
+          "高beta",
+          "创新",
+          "成长"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "QQQ",
+          "name": "Invesco QQQ Trust"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.62,
+            "why": "Growth style benchmark."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "US10Y",
+            "ref_name": "US 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.58,
+            "why": "High-duration growth is sensitive to yields."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "TSLA",
+            "ref_name": "Tesla",
+            "ref_type": "stock",
+            "relation_type": "sentiment_proxy",
+            "priority": 2,
+            "weight": 0.35,
+            "why": "Large ARKK component and high-beta growth signal."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "ARKW",
+        "name": "ARK Next Generation Internet ETF",
+        "sector": "成长",
+        "theme": [
+          "互联网创新",
+          "高beta"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "QQQ",
+          "name": "Invesco QQQ Trust"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.58,
+            "why": "Growth benchmark."
+          },
+          {
+            "ref_market": "INDEX",
+            "ref_code": "US10Y",
+            "ref_name": "US 10Y Yield",
+            "ref_type": "index",
+            "relation_type": "macro_factor",
+            "priority": 1,
+            "weight": 0.52,
+            "why": "Rate-sensitive growth style reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "BABA",
+        "name": "Alibaba",
+        "sector": "中概",
+        "theme": [
+          "中国互联网",
+          "平台经济",
+          "中概"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "KWEB",
+          "name": "KraneShares CSI China Internet ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "KWEB",
+            "ref_name": "KraneShares CSI China Internet ETF",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.92,
+            "why": "Best broad China internet basket reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "513130",
+            "ref_name": "恒生科技ETF",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 1,
+            "weight": 0.68,
+            "why": "Closest domestic/Greater China tech basket reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "PDD",
+            "ref_name": "PDD Holdings",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.48,
+            "why": "China platform peer."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BIDU",
+            "ref_name": "Baidu",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.32,
+            "why": "China ADR peer."
+          },
+          {
+            "ref_market": "FX",
+            "ref_code": "USDCNH",
+            "ref_name": "USD/CNH",
+            "ref_type": "fx",
+            "relation_type": "macro_factor",
+            "priority": 3,
+            "weight": 0.18,
+            "why": "China risk sentiment and flow context."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "BIDU",
+        "name": "Baidu",
+        "sector": "中概",
+        "theme": [
+          "中国互联网",
+          "AI",
+          "中概"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "KWEB",
+          "name": "KraneShares CSI China Internet ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "KWEB",
+            "ref_name": "KraneShares CSI China Internet ETF",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.86,
+            "why": "China internet sentiment basket."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "513130",
+            "ref_name": "恒生科技ETF",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 1,
+            "weight": 0.64,
+            "why": "Greater China tech basket reference."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BABA",
+            "ref_name": "Alibaba",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.42,
+            "why": "China ADR peer."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "PDD",
+        "name": "PDD Holdings",
+        "sector": "中概",
+        "theme": [
+          "电商",
+          "中国平台",
+          "中概"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "KWEB",
+          "name": "KraneShares CSI China Internet ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "KWEB",
+            "ref_name": "KraneShares CSI China Internet ETF",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.82,
+            "why": "China internet sentiment basket."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "BABA",
+            "ref_name": "Alibaba",
+            "ref_type": "stock",
+            "relation_type": "peer",
+            "priority": 2,
+            "weight": 0.44,
+            "why": "China platform peer."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "513130",
+            "ref_name": "恒生科技ETF",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 2,
+            "weight": 0.38,
+            "why": "Greater China tech basket reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "BILI",
+        "name": "Bilibili",
+        "sector": "中概",
+        "theme": [
+          "中概",
+          "内容平台",
+          "高beta"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "KWEB",
+          "name": "KraneShares CSI China Internet ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "KWEB",
+            "ref_name": "KraneShares CSI China Internet ETF",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.76,
+            "why": "China internet basket reference."
+          },
+          {
+            "ref_market": "CN",
+            "ref_code": "513130",
+            "ref_name": "恒生科技ETF",
+            "ref_type": "stock",
+            "relation_type": "cross_market_peer",
+            "priority": 2,
+            "weight": 0.34,
+            "why": "Greater China tech mood reference."
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "code": "ADBE",
+        "name": "Adobe",
+        "sector": "软件",
+        "theme": [
+          "软件",
+          "设计工具",
+          "AI"
+        ],
+        "primary_lead_indicator": {
+          "market": "US",
+          "code": "IGV",
+          "name": "iShares Expanded Tech-Software ETF"
+        },
+        "references": [
+          {
+            "ref_market": "US",
+            "ref_code": "IGV",
+            "ref_name": "iShares Expanded Tech-Software ETF",
+            "ref_type": "etf",
+            "relation_type": "lead_indicator",
+            "priority": 1,
+            "weight": 0.64,
+            "why": "Software sector benchmark."
+          },
+          {
+            "ref_market": "US",
+            "ref_code": "QQQ",
+            "ref_name": "Invesco QQQ Trust",
+            "ref_type": "etf",
+            "relation_type": "proxy",
+            "priority": 2,
+            "weight": 0.35,
+            "why": "Mega-cap tech mood reference."
+          }
+        ]
+      }
+    ]
+  },
+  "reference_quotes": [
+    {
+      "market": "CMDTY",
+      "code": "WTI",
+      "name": "WTI Crude Oil",
+      "price": 95.41,
+      "chg": 0.68,
+      "date": "2026-03-13",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "CMDTY",
+      "code": "BRENT",
+      "name": "Brent Crude Oil",
+      "price": 100.78,
+      "chg": 1.84,
+      "date": "2026-03-13",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "CMDTY",
+      "code": "NEWC_COAL",
+      "name": "Newcastle Coal",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "unsupported"
+    },
+    {
+      "market": "INDEX",
+      "code": "CN10Y",
+      "name": "China 10Y Yield",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "unsupported"
+    },
+    {
+      "market": "INDEX",
+      "code": "CSI_CONSUMER",
+      "name": "China Consumer Index",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "unsupported"
+    },
+    {
+      "market": "FX",
+      "code": "USDCNY",
+      "name": "USD/CNY",
+      "price": 6.8954,
+      "chg": -0.02,
+      "date": "2026-03-13",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "INDEX",
+      "code": "SCFI",
+      "name": "Shanghai Containerized Freight Index",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "unsupported"
+    },
+    {
+      "market": "INDEX",
+      "code": "DXY",
+      "name": "US Dollar Index",
+      "price": 99.724,
+      "chg": 0.55,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "INDEX",
+      "code": "SPX",
+      "name": "S&P 500 Index",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "unsupported"
+    },
+    {
+      "market": "INDEX",
+      "code": "US10Y",
+      "name": "US 10Y Yield",
+      "price": 4.273,
+      "chg": 3.39,
+      "date": "2026-03-12",
+      "time": "",
+      "source": "yahoo"
+    },
+    {
+      "market": "CMDTY",
+      "code": "LITHIUM",
+      "name": "Lithium Basket",
+      "price": null,
+      "chg": null,
+      "date": "",
+      "time": "",
+      "source": "unsupported"
+    },
+    {
+      "market": "FX",
+      "code": "USDCNH",
+      "name": "USD/CNH",
+      "price": 6.8977,
+      "chg": 0.26,
+      "date": "2026-03-13",
+      "time": "",
+      "source": "yahoo"
+    }
+  ],
+  "private_accounts": [
+    {
+      "account": "私募账户1",
+      "product": "衍复兆晟增强A号",
+      "market_value": 909216.0,
+      "pnl": 913888.6
+    },
+    {
+      "account": "私募账户1",
+      "product": "衍复兆晟1000增强C号",
+      "market_value": 838500.0,
+      "pnl": 676745.16
+    },
+    {
+      "account": "私募账户1",
+      "product": "宽德中证500指数增强68号",
+      "market_value": 1457382.95,
+      "pnl": 447382.95
+    },
+    {
+      "account": "私募账户1",
+      "product": "兴证全球从容2号",
+      "market_value": 584900.98,
+      "pnl": 84900.98
+    },
+    {
+      "account": "私募账户1",
+      "product": "量派对冲61号2期",
+      "market_value": 996100.0,
+      "pnl": -13900.0
+    },
+    {
+      "account": "私募账户2",
+      "product": "华泰金陵甄选FOF199号",
+      "market_value": 1205512.0,
+      "pnl": 347654.67
+    }
+  ],
+  "private_summary": {
+    "value": 5991611.93,
+    "pnl": 2456672.36,
+    "cost": 3534939.57
+  },
+  "nightly_report": {
+    "title": "投资日报 2026-03-13",
+    "summary": "健康分 70，风险信号 0。",
+    "today_actions": "P1 CN 600900 长江电力 降超配；P1 CN 601398 工商银行 降超配；P1 US NVDA NVIDIA 降超配；P1 US GOOG GOOG 降超配；P2 CN 510300 沪深300ETF 补低配",
+    "tomorrow_focus": "重点关注政策/宏观事件窗口与执行纪律冲突（先组合后价格）。",
+    "news_digest": "“HALO”说的，不就是央企红利策略吗？ - 新浪财经；武汉牛股华工科技登顶A股成交额“一哥”，股价惊现141.41元神秘数字，背靠光学工程全国第一高校华中科大，AI光模块龙头今年订单爆了-手机金融界 - 金融界；创新药ETF（515120）开盘跌0.50%，重仓股药明康德跌0.83%，恒瑞医药涨0.00% - 新浪财经；Microsoft 365 Copilot升级AI代理能力 Agent 365将於5月登场 每用户收费15美元 - AASTOCKS.com；欧元/美元预测：朝着1.1500的关键滑落测试七个月低点| Bitcoinworld发布于币安广场 - Binance；新华社旗下四大财经媒体看两会丨稳经济、防风险 央行“双支柱”护航高质量发展 - 新华网；🚨 资本轮换正在变得真实。 - Binance"
+  }
+}

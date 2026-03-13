@@ -1,0 +1,474 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <link rel='stylesheet' href='/theme.css?v=20260303-3'>
+    <title>Pro Decision</title>
+  
+</head>
+<body>
+  <h2>专业投资决策台 / Pro Decision Console v3</h2>
+  <div class='nav'>
+    <a href='/dashboard.html?v=20260310-1'>总控台</a>
+    <a href='/cross_market.html?v=20260310-1'>跨市场关联参考</a>
+    <a href='/pro.html?v=20260310-1'>决策台</a>
+    <a href='/cn.html?v=20260225-1'>CN</a>
+    <a href='/us.html?v=20260225-1'>US</a>
+  </div>
+  <div class='small'>自动刷新 60s · 数据源 dashboard.json · 只做决策支持，不自动交易 <button id='refreshBtn'>立即刷新</button></div>
+  <div class='small'>使用顺序：先看【风险闸门】→ 再看【执行队列】→ 最后看【候选买点】。策略模板不会直接替你选股，只会调整风险参数。</div>
+
+  <div class='grid'>
+    <div class='card span-3'><h3>组合健康分</h3><div id='health' class='kpi'>-</div><div id='healthNote' class='small'></div></div>
+    <div class='card span-3'><h3>风险雷达</h3><div id='radarText'>-</div></div>
+    <div class='card span-3'><h3>今日首要动作</h3><div id='topAction'>-</div></div>
+    <div class='card span-3'><h3>禁止动作</h3><div id='forbidden'>-</div></div>
+
+    <div class='card span-6'>
+      <h3>策略模板（Risk Preset） <span class='small'>（作用：自动填充风险参数，不直接推荐股票）</span></h3>
+      <div class='row'>
+        <label>模板
+          <select id='preset'>
+            <option value='custom'>自定义</option>
+            <option value='steady'>稳健（低波动）</option>
+            <option value='balanced'>平衡（标准）</option>
+            <option value='aggressive'>进攻（高弹性）</option>
+          </select>
+        </label>
+        <button id='applyPreset'>应用模板</button>
+      </div>
+      <div class='small'>会自动填充单笔风险%、默认止损宽度、允许仓位上限（用于仓位测算参考）。</div>
+      <div id='presetOut' class='small' style='margin-top:6px'>当前：自定义</div>
+    </div>
+
+    <div class='card span-6'>
+      <h3>周度绩效看板（基于本地复盘）</h3>
+      <table>
+        <thead><tr><th>指标</th><th>数值</th></tr></thead>
+        <tbody id='weekPerf'></tbody>
+      </table>
+      <div class='small'>统计范围：最近7天，来自“执行复盘”记录。</div>
+    </div>
+
+    <div class='card span-7'>
+      <h3>执行队列（按优先级） <span class='small'>（P1先做，P2其次，P3最后）</span></h3>
+      <table><thead><tr><th>优先</th><th>市场</th><th>标的</th><th>动作</th><th>完成标准</th></tr></thead><tbody id='queue'></tbody></table>
+    </div>
+
+    <div class='card span-5'>
+      <h3>风险闸门 <span class='small'>（RED=先降风险；YELLOW=谨慎；GREEN=可按计划执行。前三大持仓合计占比=Top3；前五大持仓合计占比=Top5；单一持仓占比=Single）</span></h3>
+      <table><thead><tr><th>指标</th><th>值</th><th>状态</th></tr></thead><tbody id='gates'></tbody></table>
+    </div>
+
+    <div class='card span-6'>
+      <h3>仓位/风险测算（Position Sizing）</h3>
+      <div class='row'>
+        <label>账户规模 <input id='acct' type='number' step='0.01'></label>
+        <label>单笔风险% <input id='riskPct' type='number' step='0.01' value='0.5'></label>
+        <label>仓位上限% <input id='capPct' type='number' step='0.1' value='10'></label>
+      </div>
+      <div class='row'>
+        <label>入场价 <input id='entry' type='number' step='0.01'></label>
+        <label>止损价 <input id='stop' type='number' step='0.01'></label>
+        <label>市场
+          <select id='market'><option>US</option><option>CN</option></select>
+        </label>
+        <button id='calcBtn'>计算</button>
+      </div>
+      <div id='sizeOut' class='small'>输入参数后点击计算</div>
+    </div>
+
+    <div class='card span-6'>
+      <h3>交易模拟器（What-if + 成本）</h3>
+      <div class='row'>
+        <label>标的 <input id='simCode' placeholder='NVDA'></label>
+        <label>方向
+          <select id='side'><option>BUY</option><option>SELL</option></select>
+        </label>
+        <label>数量 <input id='simQty' type='number' step='1'></label>
+        <label>价格 <input id='simPx' type='number' step='0.01'></label>
+      </div>
+      <div class='row'>
+        <label>手续费(bps) <input id='feeBps' type='number' step='0.1' value='2'></label>
+        <label>滑点(bps) <input id='slipBps' type='number' step='0.1' value='5'></label>
+        <label>税费(bps) <input id='taxBps' type='number' step='0.1' value='0'></label>
+        <button id='simBtn'>模拟</button>
+      </div>
+      <div id='simOut' class='small'>模拟后显示现金/仓位/交易成本影响（估算）。</div>
+    </div>
+
+    <div class='card span-6'>
+      <h3>候选买点（仅通过纪律检查后） <span class='small'>（这是系统建议池，不是强制买入）</span></h3>
+      <table><thead><tr><th>标的</th><th>信号</th><th>执行建议</th></tr></thead><tbody id='signals'></tbody></table>
+    </div>
+
+    <div class='card span-6'>
+      <h3>模型推荐池（可新增） <span class='small'>（我给你的候选，不限于当前持仓）</span></h3>
+      <table><thead><tr><th>市场</th><th>代码</th><th>名称</th><th>买入区间</th><th>逻辑</th><th>优先级</th></tr></thead><tbody id='modelPool'></tbody></table>
+    </div>
+
+    <div class='card span-6'>
+      <h3>下一个事件窗口</h3>
+      <table><thead><tr><th>日期</th><th>市场</th><th>事件</th><th>重要性</th></tr></thead><tbody id='events'></tbody></table>
+    </div>
+
+    <div class='card span-12'>
+      <h3>执行复盘卡片（Post-Trade Review）</h3>
+      <div class='row'>
+        <label>代码 <input id='rvCode' placeholder='MSFT'></label>
+        <label>方向 <select id='rvSide'><option>BUY</option><option>SELL</option></select></label>
+        <label>信号标签
+          <select id='rvSetup'>
+            <option value='BUY_ZONE'>BUY_ZONE（买点）</option>
+            <option value='BREAKOUT'>BREAKOUT（突破）</option>
+            <option value='REBALANCE'>REBALANCE（再平衡）</option>
+            <option value='RISK_CUT'>RISK_CUT（风控减仓）</option>
+            <option value='TAKE_PROFIT'>TAKE_PROFIT（止盈）</option>
+          </select>
+        </label>
+        <label>结果(R) <input id='rvR' type='number' step='0.1' placeholder='例如 1.5'></label>
+        <label>成本(bps) <input id='rvCostBps' type='number' step='0.1' placeholder='例如 7.5'></label>
+        <label>是否遵守纪律
+          <select id='rvDisc'><option value='yes'>是</option><option value='no'>否</option></select>
+        </label>
+      </div>
+      <textarea id='rvNote' placeholder='复盘要点：触发条件是否清晰？入场是否急躁？止损是否执行？'></textarea>
+      <div class='row'>
+        <button id='rvAdd'>保存复盘</button>
+        <button id='rvClear'>清空复盘数据</button>
+      </div>
+      <table><thead><tr><th>时间</th><th>交易</th><th>信号</th><th>R</th><th>纪律</th><th>归因</th><th>备注</th></tr></thead><tbody id='rvBody'></tbody></table>
+    </div>
+
+    <div class='card span-12'>
+      <h3>信号胜率看板（MVP）</h3>
+      <div class='row'>
+        <label>最小样本数 <input id='gateMinN' type='number' step='1' value='20'></label>
+        <label>最小胜率% <input id='gateMinWin' type='number' step='1' value='55'></label>
+        <label>最小平均R <input id='gateMinR' type='number' step='0.1' value='0.3'></label>
+      </div>
+      <table><thead><tr><th>信号</th><th>样本数</th><th>胜率</th><th>平均R</th><th>纪律遵守率</th><th>建议权重</th><th>结论</th></tr></thead><tbody id='setupPerf'></tbody></table>
+      <div class='small'>基于本地复盘数据统计，用于判断“哪些信号值得继续做，哪些要降权”。</div>
+    </div>
+
+    <div class='card span-12'>
+      <h3>执行日志（本地）</h3>
+      <div class='row'>
+        <input id='logText' style='min-width:380px;flex:1' placeholder='例如：已减仓 NVDA 50 股，等待下一档'>
+        <button id='logAdd'>记录</button>
+        <button id='logClear'>清空</button>
+      </div>
+      <table><thead><tr><th>时间</th><th>内容</th></tr></thead><tbody id='logBody'></tbody></table>
+      <div class='small'>日志存储在浏览器 localStorage（仅当前浏览器可见）。</div>
+    </div>
+
+    <div class='card span-12'>
+      <h3>交易前清单（Professional）</h3>
+      <ol>
+        <li>先看 <b>风险闸门</b>：若存在 RED，优先降风险，再考虑新增仓位。</li>
+        <li>再看 <b>执行队列 P1</b>：至少完成一项 P1。</li>
+        <li>最后看 <b>候选买点</b>：仅在“非超配 + 风险预算允许”时执行。</li>
+      </ol>
+      <div class='small'>建议口令："先组合，后价格；先纪律，后观点"</div>
+    </div>
+  </div>
+
+<script>
+let latestData = null;
+const esc=s=>(s??'').toString().replace(/</g,'&lt;');
+const fmt=n=>(Number(n)||0).toLocaleString(undefined,{maximumFractionDigits:2});
+const statusPill=s=>{
+  const m=(s||'').toUpperCase();
+  if(m.includes('RED')) return `<span class='pill red'>RED</span>`;
+  if(m.includes('YELLOW')) return `<span class='pill yellow'>YELLOW</span>`;
+  if(m.includes('GREEN')) return `<span class='pill green'>GREEN</span>`;
+  return `<span class='pill blue'>${esc(s||'-')}</span>`;
+}
+
+function holdPriceByCode(code){
+  const h=(latestData?.holdings_view||[]).find(x=>String(x.code).toUpperCase()===String(code).toUpperCase());
+  return h? Number(h.price||0):0;
+}
+
+function renderLogs(){
+  const list = JSON.parse(localStorage.getItem('pro_logs')||'[]');
+  const el = document.getElementById('logBody');
+  el.innerHTML = '';
+  list.slice().reverse().forEach(x=>{
+    el.innerHTML += `<tr><td class='mono'>${esc(x.ts)}</td><td>${esc(x.text)}</td></tr>`;
+  });
+}
+
+function classifyAttribution(x){
+  const r=Number(x.r||0);
+  const disc=(x.disc==='yes');
+  const setup=String(x.setup||'').toUpperCase();
+  const cost=Number(x.costBps||0);
+  if(setup==='RISK_CUT' && r<=0) return '风险保护成本（可接受）';
+  if(r>0 && disc) return cost>15 ? '策略有效，但成本偏高' : '策略有效（Alpha+）';
+  if(r<0 && !disc) return '执行偏差（纪律问题）';
+  if(r<0 && disc) return '信号失效（需降权）';
+  return '中性/待观察';
+}
+
+function renderReviews(){
+  const list = JSON.parse(localStorage.getItem('pro_reviews')||'[]');
+  const el = document.getElementById('rvBody');
+  el.innerHTML='';
+  list.slice().reverse().forEach(x=>{
+    const attr=classifyAttribution(x);
+    el.innerHTML += `<tr><td class='mono'>${esc(x.ts)}</td><td class='mono'>${esc(x.code)} ${esc(x.side)}</td><td>${esc(x.setup||'BUY_ZONE')}</td><td>${fmt(x.r)}</td><td>${x.disc==='yes'?'✅':'❌'}</td><td>${esc(attr)}</td><td>${esc(x.note||'')}</td></tr>`;
+  });
+  renderWeekPerf(list);
+  renderSetupPerf(list);
+}
+
+function renderSetupPerf(list){
+  const body=document.getElementById('setupPerf');
+  if(!body) return;
+  const minN=Number(document.getElementById('gateMinN')?.value||20);
+  const minWin=Number(document.getElementById('gateMinWin')?.value||55);
+  const minR=Number(document.getElementById('gateMinR')?.value||0.3);
+
+  const by={};
+  (list||[]).forEach(x=>{
+    const k=String(x.setup||'BUY_ZONE').toUpperCase();
+    if(!by[k]) by[k]=[];
+    by[k].push(x);
+  });
+  const keys=Object.keys(by);
+  if(!keys.length){ body.innerHTML=`<tr><td colspan='7' class='small'>暂无复盘样本，先累计 10+ 笔更有参考价值。</td></tr>`; return; }
+
+  const rows=keys.map(k=>{
+    const arr=by[k];
+    const n=arr.length;
+    const wins=arr.filter(x=>Number(x.r)>0).length;
+    const disc=arr.filter(x=>x.disc==='yes').length;
+    const avgR=n?arr.reduce((a,b)=>a+Number(b.r||0),0)/n:0;
+    const winRate=n?wins/n*100:0;
+    const discRate=n?disc/n*100:0;
+    let weight='0.5x';
+    let verdict='观察';
+    if(n<minN){ weight='0.5x'; verdict='样本不足，先观察'; }
+    else if(winRate>=minWin && avgR>=minR){ weight='1.0x'; verdict='通过门槛，可加权'; }
+    else if(winRate<Math.max(35,minWin-10) || avgR<0){ weight='0x'; verdict='未通过，降权/暂停'; }
+    else { weight='0.5x'; verdict='边缘区间，谨慎'; }
+    return {k,n,winRate,avgR,discRate,verdict,weight};
+  }).sort((a,b)=>b.avgR-a.avgR);
+
+  body.innerHTML='';
+  rows.forEach(r=>{
+    body.innerHTML += `<tr><td>${esc(r.k)}</td><td>${r.n}</td><td>${fmt(r.winRate)}%</td><td>${fmt(r.avgR)}</td><td>${fmt(r.discRate)}%</td><td><b>${esc(r.weight)}</b></td><td>${esc(r.verdict)}</td></tr>`;
+  });
+}
+
+function renderWeekPerf(list){
+  const now=Date.now();
+  const recent=(list||[]).filter(x=>now-new Date(x.ts).getTime()<=7*24*3600*1000);
+  const n=recent.length;
+  const win=recent.filter(x=>Number(x.r)>0).length;
+  const disc=recent.filter(x=>x.disc==='yes').length;
+  const avgR=n? recent.reduce((a,b)=>a+Number(b.r||0),0)/n : 0;
+  const row=[
+    ['复盘交易数(7天)', n],
+    ['胜率', n?`${fmt(win/n*100)}%`:'-'],
+    ['平均R', n?fmt(avgR):'-'],
+    ['纪律遵守率', n?`${fmt(disc/n*100)}%`:'-']
+  ];
+  const el=document.getElementById('weekPerf');
+  el.innerHTML='';
+  row.forEach(x=>el.innerHTML+=`<tr><td>${x[0]}</td><td><b>${x[1]}</b></td></tr>`);
+}
+
+function applyPreset(name){
+  const map={
+    steady:{riskPct:0.35, capPct:8, stopGap:0.06, note:'稳健模板：低风险、低仓位上限'},
+    balanced:{riskPct:0.50, capPct:10, stopGap:0.08, note:'平衡模板：标准执行参数'},
+    aggressive:{riskPct:0.80, capPct:15, stopGap:0.10, note:'进攻模板：高风险承受，仅适用于高把握度 setups'}
+  };
+  if(!map[name]){
+    document.getElementById('presetOut').textContent='当前：自定义'; return;
+  }
+  const p=map[name];
+  document.getElementById('riskPct').value=p.riskPct;
+  document.getElementById('capPct').value=p.capPct;
+  const entry=Number(document.getElementById('entry').value||0);
+  if(entry>0){
+    const stop = entry*(1-p.stopGap);
+    document.getElementById('stop').value = stop.toFixed(2);
+  }
+  document.getElementById('presetOut').textContent = `当前：${p.note}`;
+}
+
+async function load(){
+  const d = await (await fetch('/dashboard.json?ts='+Date.now())).json();
+  latestData = d;
+
+  const hs=(d.portfolio_health?.health_score ?? d.health_breakdown?.total ?? 0);
+  document.getElementById('health').textContent = Math.round(hs);
+  document.getElementById('healthNote').textContent = `更新时间: ${d.updated_at || '-'}`;
+  const rr=d.risk_radar||{};
+  document.getElementById('radarText').innerHTML = `单票: <b>${fmt(rr.single)}%</b> · 行业: <b>${fmt(rr.sector)}%</b> · 回撤: <b>${fmt(rr.drawdown)}%</b>`;
+  document.getElementById('topAction').textContent = d.decision_cards?.top_action || '-';
+  document.getElementById('forbidden').textContent = d.decision_cards?.forbidden || '-';
+
+  const total = Number(d.market_summary?.US_value || 0) + Number(d.market_summary?.CN_value || 0) + Number(d.market_summary?.PM_value||0);
+  document.getElementById('acct').value = total ? total.toFixed(2) : '';
+
+  const queue = (d.execute_list||[]).slice(0,12);
+  const qEl = document.getElementById('queue'); qEl.innerHTML='';
+  queue.forEach(x=>{
+    const p = (x.priority||'P3');
+    const pc = p==='P1'?'red':(p==='P2'?'yellow':'blue');
+    qEl.innerHTML += `<tr><td><span class='pill ${pc}'>${esc(p)}</span></td><td>${esc(x.market)}</td><td class='mono'>${esc(x.code)} ${esc(x.name||'')}</td><td>${esc(x.action)}<div class='small'>${esc(x.note||'')}</div></td><td>${esc(x.done_when||'-')}</td></tr>`;
+  });
+
+  const gates = (d.hard_thresholds||[]).filter(x=>['Single','Top5','Top3'].includes(x.metric)).slice(0,8);
+  const gEl = document.getElementById('gates'); gEl.innerHTML='';
+  const metricLabel=(m)=>{
+    if(m==='Top3') return '前三大持仓合计占比';
+    if(m==='Top5') return '前五大持仓合计占比';
+    if(m==='Single') return '单一持仓占比';
+    return m;
+  };
+  gates.forEach(x=>{
+    const desc = x.metric==='Top3' ? '越高表示资金更集中在3个标的' : (x.metric==='Top5' ? '越高表示前五持仓集中度偏高' : '单个标的占比过高会放大波动');
+    gEl.innerHTML += `<tr><td>${esc(x.market)} ${esc(metricLabel(x.metric))}<div class='small'>${esc(desc)}</div><div class='small mono'>${esc(x.code)}</div></td><td>${fmt(x.value)}%</td><td>${statusPill(x.status)}</td></tr>`;
+  });
+
+  const sig = (d.signals||[]).filter(x=>x.level==='BUY_ZONE').slice(0,8);
+  const sEl = document.getElementById('signals'); sEl.innerHTML='';
+  sig.forEach(x=>{
+    const advice = x.final_action==='执行' ? '可执行（仍需风控）' : `暂缓：${x.reason||'纪律限制'}`;
+    const tags = (x.signal_tags||[]).length ? ` [${(x.signal_tags||[]).join(' / ')}]` : '';
+    sEl.innerHTML += `<tr><td class='mono'>${esc(x.market)} ${esc(x.code)}</td><td>${esc((x.message||'-') + tags)}</td><td>${esc(advice)}</td></tr>`;
+  });
+  if(!sig.length) sEl.innerHTML='<tr><td colspan="3" class="small">暂无买点信号</td></tr>';
+
+  const pool=(d.recommendations_pool||[]).slice(0,8);
+  const mp=document.getElementById('modelPool'); if(mp){mp.innerHTML='';
+    pool.forEach(x=>{mp.innerHTML += `<tr><td>${esc(x.market)}</td><td class='mono'>${esc(x.code)}</td><td>${esc(x.name||'-')}</td><td>${esc(x.buy_zone||'-')}</td><td>${esc(x.thesis||'-')}</td><td>${esc(x.priority||'-')}</td></tr>`});
+    if(!pool.length) mp.innerHTML='<tr><td colspan="6" class="small">暂无候选，后续会持续补充。</td></tr>';
+  }
+
+
+  const ev = (d.event_calendar||[]).slice(0,5);
+  const eEl = document.getElementById('events'); eEl.innerHTML='';
+  ev.forEach(x=>{
+    const c = x.importance==='高'?'red':(x.importance==='中'?'yellow':'green');
+    eEl.innerHTML += `<tr><td>${esc(x.date)}</td><td>${esc(x.market)}</td><td>${esc(x.event)}</td><td><span class='pill ${c}'>${esc(x.importance)}</span></td></tr>`;
+  });
+}
+
+// preset
+document.getElementById('applyPreset').addEventListener('click', ()=>{
+  applyPreset(document.getElementById('preset').value);
+});
+
+// position sizing
+document.getElementById('calcBtn').addEventListener('click', ()=>{
+  const acct=Number(document.getElementById('acct').value||0);
+  const riskPct=Number(document.getElementById('riskPct').value||0)/100;
+  const capPct=Number(document.getElementById('capPct').value||0)/100;
+  const entry=Number(document.getElementById('entry').value||0);
+  const stop=Number(document.getElementById('stop').value||0);
+  if(!acct || !riskPct || !entry || !stop || entry===stop){
+    document.getElementById('sizeOut').innerHTML = `<span class='bad'>参数不完整或无效</span>`; return;
+  }
+  const riskAmt = acct*riskPct;
+  const perShareRisk = Math.abs(entry-stop);
+  const qtyByRisk = Math.floor(riskAmt/perShareRisk);
+  const maxNotional = acct*capPct;
+  const qtyByCap = Math.floor(maxNotional/entry);
+  const finalQty = Math.max(0, Math.min(qtyByRisk, qtyByCap));
+  const notional = finalQty*entry;
+  const capUsed = acct? (notional/acct*100):0;
+  document.getElementById('sizeOut').innerHTML =
+    `风险额度: <b>${fmt(riskAmt)}</b> · 每股风险: <b>${fmt(perShareRisk)}</b><br>`+
+    `风险约束数量: <b>${fmt(qtyByRisk)}</b> · 仓位上限数量: <b>${fmt(qtyByCap)}</b><br>`+
+    `最终建议数量: <b>${fmt(finalQty)}</b> · 名义仓位: <b>${fmt(notional)}</b> (${fmt(capUsed)}%)`;
+});
+
+// simulator
+document.getElementById('simBtn').addEventListener('click', ()=>{
+  const code=(document.getElementById('simCode').value||'').trim().toUpperCase();
+  const side=document.getElementById('side').value;
+  const qty=Number(document.getElementById('simQty').value||0);
+  let px=Number(document.getElementById('simPx').value||0);
+  if(!px) px=holdPriceByCode(code);
+  const feeBps=Number(document.getElementById('feeBps').value||0);
+  const slipBps=Number(document.getElementById('slipBps').value||0);
+  const taxBps=Number(document.getElementById('taxBps').value||0);
+  if(!code || !qty || !px){
+    document.getElementById('simOut').innerHTML=`<span class='bad'>请输入标的/数量/价格（或确保标的存在于持仓以自动带价）</span>`;return;
+  }
+
+  const gross=qty*px;
+  const fee= gross*(feeBps/10000);
+  const slip= gross*(slipBps/10000);
+  const tax= gross*(taxBps/10000);
+  const cost=fee+slip+tax;
+
+  const cashImpact = side==='BUY' ? -(gross+cost) : (gross-cost);
+  const h=(latestData?.holdings_view||[]).find(x=>String(x.code).toUpperCase()===code);
+  const oldQty=Number(h?.quantity||0), newQty=side==='BUY'?oldQty+qty:Math.max(0,oldQty-qty);
+  const breakEvenBps = gross>0 ? (cost/gross*10000) : 0;
+
+  document.getElementById('simOut').innerHTML =
+    `成交额: <b>${fmt(gross)}</b> · 成本: <b>${fmt(cost)}</b>（费${fmt(fee)} + 滑点${fmt(slip)} + 税${fmt(tax)}）<br>`+
+    `净现金影响: <b class='${cashImpact>=0?'oktxt':'bad'}'>${cashImpact>=0?'+':''}${fmt(cashImpact)}</b> · 回本门槛: <b>${fmt(breakEvenBps)} bps</b><br>`+
+    `持仓数量变化: <b>${fmt(oldQty)}</b> → <b>${fmt(newQty)}</b>（${code} @ ${fmt(px)}）`;
+});
+
+// logs
+document.getElementById('logAdd').addEventListener('click', ()=>{
+  const t=(document.getElementById('logText').value||'').trim();
+  if(!t) return;
+  const list = JSON.parse(localStorage.getItem('pro_logs')||'[]');
+  list.push({ts:new Date().toISOString(), text:t});
+  localStorage.setItem('pro_logs', JSON.stringify(list.slice(-200)));
+  document.getElementById('logText').value='';
+  renderLogs();
+});
+document.getElementById('logClear').addEventListener('click', ()=>{
+  localStorage.removeItem('pro_logs');
+  renderLogs();
+});
+
+// reviews
+document.getElementById('rvAdd').addEventListener('click', ()=>{
+  const code=(document.getElementById('rvCode').value||'').trim().toUpperCase();
+  const side=document.getElementById('rvSide').value;
+  const setup=document.getElementById('rvSetup').value;
+  const r=Number(document.getElementById('rvR').value||0);
+  const costBps=Number(document.getElementById('rvCostBps').value||0);
+  const disc=document.getElementById('rvDisc').value;
+  const note=(document.getElementById('rvNote').value||'').trim();
+  if(!code){alert('请先填写代码');return;}
+  const list = JSON.parse(localStorage.getItem('pro_reviews')||'[]');
+  list.push({ts:new Date().toISOString(), code, side, setup, r, costBps, disc, note});
+  localStorage.setItem('pro_reviews', JSON.stringify(list.slice(-500)));
+  document.getElementById('rvCode').value='';
+  document.getElementById('rvR').value='';
+  document.getElementById('rvCostBps').value='';
+  document.getElementById('rvNote').value='';
+  renderReviews();
+});
+document.getElementById('rvClear').addEventListener('click', ()=>{
+  localStorage.removeItem('pro_reviews');
+  renderReviews();
+});
+
+['gateMinN','gateMinWin','gateMinR'].forEach(id=>{
+  const el=document.getElementById(id);
+  if(el) el.addEventListener('input', ()=>renderSetupPerf(JSON.parse(localStorage.getItem('pro_reviews')||'[]')));
+});
+
+document.getElementById('refreshBtn').addEventListener('click', load);
+load();
+renderLogs();
+renderReviews();
+setInterval(load, 60000);
+</script>
+</body></html>

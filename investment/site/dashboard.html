@@ -1,0 +1,924 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <link rel='stylesheet' href='/theme.css?v=20260303-3'>
+  <title>Dashboard</title>
+  <style>
+    .v2-hide-small{display:none !important;}
+    @media (max-width:768px){
+      body.mobile-compact-on .mobile-only{display:block !important;}
+      body.mobile-compact-on .desktop-only{display:none !important;}
+      body:not(.mobile-compact-on) .mobile-only{display:none !important;}
+      body:not(.mobile-compact-on) .desktop-only{display:block !important;}
+    }
+  </style>
+</head>
+<body>
+<div class='status-wrap'><h2>总控台 / Global Control</h2><span id='loadStatus' class='status-pill warn'><span class='dot'></span>加载中</span></div>
+<div class='nav'><a href='/dashboard.html?v=20260310-1'>总控台</a><a href='/cross_market.html?v=20260310-1'>跨市场关联参考</a><a href='/pro.html?v=20260310-1'>决策台</a><a href='/cn.html?v=20260310-1'>CN系统</a><a href='/us.html?v=20260310-1'>US系统</a></div>
+<div class='small'>自动刷新：智能调度。 <button id='btnRefresh'>立即刷新</button> <button id='btnCompact' class='small'>🧾 精简说明</button> <button id='btnMobileView' class='small'>📱 手机精简</button></div>
+<div id='metaLine' class='small'>最后更新：--</div>
+<div id='alertBar'></div>
+<div id='riskHero'></div>
+<div class='sec' id='doNowSec'><h3>🎯 现在就做（Do This Now）</h3><div id='doNow'></div></div>
+<div class='sec' id='buyDeskSec'>
+  <h3>🛒 买入决策台（Buy Decision Desk） <span class='small'>（评分 + 建仓节奏 + 组合影响预览）</span></h3>
+  <div id='buyImpact'></div>
+  <div id='buyGateSummary' class='small'></div>
+  <div class='row'><span class='small'>筛选：</span><button class='buyflt active' data-mode='ACTIONABLE'>仅可执行(BUY/WATCH)</button><button class='buyflt' data-mode='ALL'>全部候选</button><button class='buyflt' data-mode='AVOID'>仅AVOID</button></div>
+  <div id='avoidHint' class='small'></div>
+  <div id='buyQueueCards' class='mobile-only mobile-card-list'></div>
+  <div class='desktop-only'>
+    <table>
+      <thead><tr><th>Rank</th><th>System</th><th>Code</th><th>Name</th><th>Score</th><th>Decision</th><th>Entry Plan</th><th>Position</th><th>Score Breakdown</th><th>Reason</th></tr></thead>
+      <tbody id='buyQueue'></tbody>
+    </table>
+  </div>
+</div>
+
+<div class='sec' id='divergenceSec'>
+  <h3>🧭 背离信号 / Divergence Signals <span class='small'>（只看重要持仓；高置信度看涨背离会触发主动提醒）</span></h3>
+  <div id='divergenceCards' class='mobile-only mobile-card-list'></div>
+  <div class='desktop-only'>
+    <table>
+      <thead><tr><th>System</th><th>Code</th><th>Name</th><th>Signal</th><th>Confidence</th><th>Buy Candidate</th><th>Summary</th></tr></thead>
+      <tbody id='divergenceTable'></tbody>
+    </table>
+  </div>
+</div>
+
+<div class='sec'><h3>1) 总资产总览 <span class='small'>（看整体规模和中美占比）</span> <button id='btnPrivacy' class='small'>👁️ 点击显示</button></h3><div id='msum'></div></div>
+<div class='sec'><h3>1.5) 今日变动（vs 昨日） <span class='small'>（快速看净值变化）</span></h3><div id='dayChange'></div></div>
+<div class='sec'>
+  <h3>2) 风险油箱 / Risk Budget Tank <span class='small'>（Target=允许最大回撤；Current=当前回撤；Used=已使用比例；Remaining=剩余风险空间；Level=风险状态）</span></h3>
+  <div id='tankCards' class='mobile-only mobile-card-list'></div>
+  <div class='desktop-only'><table><thead><tr><th>System</th><th>Max DD Target</th><th>Current DD</th><th>Used</th><th>Remaining</th><th>Level</th></tr></thead><tbody id='tank'></tbody></table></div>
+  <div class='small'>Level解释：GREEN=安全区；YELLOW=预警；RED=风险高，优先降仓/降波动。</div>
+</div>
+<div class='sec'>
+  <h3>2.5) US 开放风险监控（8%-10%） <span class='small'>（超限自动红色预警）</span></h3>
+  <div id='usRiskBox'></div>
+</div>
+<div class='sec'><h3>3) 今日唯一重点 <span class='small'>（你今天最该做的1件事）</span></h3><div id='focus'></div></div>
+<div class='sec'><h3>4) 本周三条执行 <span class='small'>（按优先级执行）</span></h3>
+  <div class='row'><span class='small'>筛选：</span><button class='flt active' data-pr='ALL'>全部</button><button class='flt' data-pr='P1'>P1</button><button class='flt' data-pr='P2'>P2</button><button class='flt' data-pr='P1_RISK'>仅P1风控</button><button id='btnMobileExpand' class='small mobile-only'>📂 手机展开全部</button><button id='btnMobileUndone' class='small mobile-only'>🧹 只看未处理：关</button><button id='btnMobileResetDone' class='small mobile-only'>♻️ 清空完成</button><button id='btnExportP1' class='small'>📋 导出P1风控</button><button id='btnCopyP1' class='small'>📎 复制指令</button><button id='btnNightBrief' class='small'>🌙 生成夜间简报</button><button id='btnCopyNightBrief' class='small'>📝 复制夜间简报</button></div>
+  <div id='top3Cards' class='mobile-only mobile-card-list'></div>
+  <div class='desktop-only'><table><thead><tr><th>优先级</th><th>系统</th><th>代码</th><th>名称</th><th>动作</th><th>预计影响</th><th>完成标准</th></tr></thead><tbody id='top3'></tbody></table></div>
+  <div id='p1ExportBox' class='small'></div>
+  <div id='nightBriefBox' class='small'></div>
+</div>
+<div class='sec'><h3>5) Top风险贡献者 Top3 <span class='small'>（不是收益榜，专看“哪里最危险”）</span></h3><div id='risk3Cards' class='mobile-only mobile-card-list'></div><div class='desktop-only'><table><thead><tr><th>系统</th><th>代码</th><th>名称</th><th>当前%</th><th>状态</th></tr></thead><tbody id='risk3'></tbody></table></div></div>
+
+<script>
+function esc(s){return (s??'').toString().replace(/</g,'&lt;')}
+function fmt(x){return (Number(x)||0).toLocaleString(undefined,{maximumFractionDigits:2})}
+function signFmt(v, unit=''){ const n=Number(v||0); return `${n>0?'+':''}${fmt(n)}${unit}` }
+function toneCls(v){ return Number(v)>=0 ? 'oktxt' : 'bad' }
+
+let currentPriorityFilter='ALL';
+let currentBuyFilter='ACTIONABLE';
+let privacyOn=true; // 默认隐藏金额
+let compactOn=true;
+const isMobileDevice = window.matchMedia('(max-width: 768px)').matches;
+let mobileCompactOn = (localStorage.getItem('dashboard_mobile_compact') ?? (isMobileDevice ? '1' : '0')) === '1';
+let mobileUndoneOnly = (localStorage.getItem('dashboard_mobile_undone_only') ?? '0') === '1';
+window.__dashboardData={};
+window.__refreshState={ baseMs:60000, maxMs:300000, failCount:0, timer:null };
+window.__riskTicker=null;
+
+function maskAmountText(s){
+  if(!privacyOn) return s;
+  return String(s).replace(/[\d,.]+/g,'****');
+}
+function privacyLabel(){
+  const b=document.getElementById('btnPrivacy');
+  if(b) b.textContent = privacyOn ? '🙈 点击显示' : '👁️ 点击隐藏';
+}
+function compactLabel(){
+  const b=document.getElementById('btnCompact');
+  if(b) b.textContent = compactOn ? '🧾 精简说明' : '📖 展开说明';
+}
+function mobileViewLabel(){
+  const b=document.getElementById('btnMobileView');
+  if(!b) return;
+  b.textContent = mobileCompactOn ? '📱 手机精简：开' : '📱 手机精简：关';
+}
+function mobileExpandLabel(){
+  const b=document.getElementById('btnMobileExpand');
+  if(!b) return;
+  b.textContent = currentPriorityFilter==='ALL' ? '📂 已展开全部' : '📂 手机展开全部';
+}
+function mobileUndoneLabel(){
+  const b=document.getElementById('btnMobileUndone');
+  if(!b) return;
+  b.textContent = mobileUndoneOnly ? '🧹 只看未处理：开' : '🧹 只看未处理：关';
+}
+function applyMobileMode(){
+
+
+  const body=document.body;
+  if(!body) return;
+  if(mobileCompactOn) body.classList.add('mobile-compact-on');
+  else body.classList.remove('mobile-compact-on');
+}
+function applyCompactMode(){
+  document.querySelectorAll('.small').forEach(el=>{
+    // 保留关键交互控件，避免“精简模式”把按钮也隐藏导致无法操作
+    if(el.id==='metaLine' || el.id==='btnPrivacy' || el.id==='btnCompact' || el.id==='btnRefresh' || el.id==='btnMobileView') return;
+    if(el.tagName==='BUTTON' || el.tagName==='INPUT' || el.tagName==='SELECT' || el.tagName==='LABEL') return;
+    if(compactOn) el.classList.add('v2-hide-small');
+    else el.classList.remove('v2-hide-small');
+  });
+}
+
+function renderAlerts(d){
+  const bar=document.getElementById('alertBar');
+  if(!bar) return;
+  const us=(d.us_open_risk||{});
+  const tanks=(d.risk_tanks||[]);
+  const redTank=tanks.find(x=>(x.risk_level||'').toUpperCase()==='RED');
+  const yellowTank=tanks.find(x=>(x.risk_level||'').toUpperCase()==='YELLOW');
+  const usSt=(us.status||'IN_RANGE').toUpperCase();
+  if(usSt==='OVERLOAD'){
+    bar.innerHTML=`<div class='sec alert redline'><b>⚠️ 风险优先：</b>US开放风险 ${Number(us.open_risk_pct||0).toFixed(2)}% 已超上限，已自动开启“P1风控置顶模式”。</div>`;
+    return;
+  }
+  if(redTank){
+    bar.innerHTML=`<div class='sec alert redline'><b>⚠️ 风险优先：</b>${redTank.system} 风险油箱 RED，优先执行风控动作。</div>`;
+    return;
+  }
+  if(yellowTank || usSt==='HIGH'){
+    bar.innerHTML=`<div class='sec alert yellowline'><b>⏳ 预警：</b>当前处于YELLOW/HIGH区间，新增仓位需更谨慎。</div>`;
+    return;
+  }
+  bar.innerHTML=`<div class='sec alert greenline'><b>✅ 正常：</b>当前风险处于可控区间，按纪律执行即可。</div>`;
+}
+
+function renderRiskHero(d){
+  const box=document.getElementById('riskHero');
+  if(!box) return;
+  const us=(d.us_open_risk||{});
+  const tanks=(d.risk_tanks||[]);
+  const red=tanks.find(x=>String(x.risk_level||'').toUpperCase()==='RED');
+  const yellow=tanks.find(x=>String(x.risk_level||'').toUpperCase()==='YELLOW');
+  const usSt=String(us.status||'IN_RANGE').toUpperCase();
+
+  const cd = nextHourCountdown();
+  if(usSt==='OVERLOAD' || red){
+    box.innerHTML=`<div class='sec alert redline'><b>🧭 V2 风险主信号：</b>高风险模式（先风控后进攻）。仅执行 P1 风控/降超配动作。<span class='small'> 下次检查倒计时 ${cd}</span></div>`;
+    return;
+  }
+  if(usSt==='HIGH' || yellow){
+    box.innerHTML=`<div class='sec alert yellowline'><b>🧭 V2 风险主信号：</b>预警模式（谨慎加仓）。优先处理偏离过大的仓位。<span class='small'> 下次检查倒计时 ${cd}</span></div>`;
+    return;
+  }
+  box.innerHTML=`<div class='sec alert greenline'><b>🧭 V2 风险主信号：</b>常规模式（可按纪律推进买入与再平衡）。<span class='small'> 下次检查倒计时 ${cd}</span></div>`;
+}
+
+function renderDoNow(d){
+  const box=document.getElementById('doNow');
+  if(!box) return;
+  const us=(d.us_open_risk||{});
+  const tanks=(d.risk_tanks||[]);
+  const riskHigh = (String(us.status||'').toUpperCase()==='OVERLOAD') || tanks.some(x=>String(x.risk_level||'').toUpperCase()==='RED');
+  const all=(d.execute_list||[]);
+  if(!all.length){ box.innerHTML=`<div class='card small'>当前无可执行动作</div>`; return; }
+
+  const score=(x)=>{
+    let s=0;
+    const a=String(x.action||'');
+    if(String(x.priority||'').toUpperCase()==='P1') s-=200;
+    if(a.includes('风控')||a.includes('减仓')||a.includes('降超配')) s-=120;
+    if(a.includes('候选买入')||a.includes('补低配')) s+=60;
+    if(!riskHigh && a.includes('补低配')) s-=20;
+    return s;
+  };
+  const pick=[...all].sort((a,b)=>score(a)-score(b))[0];
+  const why = riskHigh ? '风险模式触发：优先执行风控/P1任务。' : '当前优先级与偏离度综合排序第一。';
+  box.innerHTML=`<div class='card'><b>动作：</b>${esc(pick.market||'')} ${esc(pick.code||'')} ${esc(pick.name||'')} · <span class='txt-red'>${esc(pick.action||'执行')}</span></div>
+  <div class='card'><b>原因：</b>${why}</div>
+  <div class='card'><b>完成标准：</b>${esc(pick.done_when||'完成对应风险/仓位调整并复核')}</div>`;
+}
+
+function getRiskMode(d){
+  const us=(d.us_open_risk||{});
+  const tanks=(d.risk_tanks||[]);
+  const usSt=String(us.status||'IN_RANGE').toUpperCase();
+  if(usSt==='OVERLOAD' || tanks.some(x=>String(x.risk_level||'').toUpperCase()==='RED')) return 'HIGH';
+  if(usSt==='HIGH' || tanks.some(x=>String(x.risk_level||'').toUpperCase()==='YELLOW')) return 'MID';
+  return 'LOW';
+}
+
+function parseDeviation(note){
+  const m=String(note||'').match(/([-+]?\d+(?:\.\d+)?)%/);
+  return m ? Number(m[1]) : 0;
+}
+function compactBreakdown(s){
+  const arr=String(s||'').split(' | ').map(x=>x.trim()).filter(Boolean);
+  if(arr.length<=3) return arr.join(' · ');
+  return `${arr.slice(0,3).join(' · ')} · ...`;
+}
+function nextHourCountdown(){
+  const now=new Date();
+  const nxt=new Date(now);
+  nxt.setMinutes(60,0,0);
+  const ms=nxt-now;
+  const m=Math.floor(ms/60000);
+  const s=Math.floor((ms%60000)/1000);
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+}
+function getP1RiskList(d){
+  return (d.execute_list||[]).filter(x=>String(x.priority||'').toUpperCase()==='P1' && (String(x.action||'').includes('风控')||String(x.action||'').includes('减仓')||String(x.action||'').includes('降超配')));
+}
+function getSellNeedByCode(d,market,code){
+  const ht=(d.hard_thresholds||[]).find(x=>String(x.metric||'')==='Single' && String(x.market||'')===String(market||'') && String(x.code||'')===String(code||''));
+  if(ht && (ht.needed_sell || ht.needed_sell_shares)){
+    return {shares:Number(ht.needed_sell_shares||0), amount:Number(ht.needed_sell||0), src:'threshold'};
+  }
+  const note=(d.execute_list||[]).find(x=>x.market===market && x.code===code);
+  const m=String(note?.note||'').match(/先卖\s*([\d.]+)\s*股/);
+  const shares=m?Number(m[1]):0;
+  if(shares>0){
+    const h=(d.holdings_view||[]).find(x=>x.market===market && x.code===code);
+    const px=Number(h?.price||0);
+    return {shares, amount:px*shares, src:'note'};
+  }
+  return {shares:0, amount:0, src:'none'};
+}
+function calcImpactText(d,item){
+  const need=getSellNeedByCode(d,item.market,item.code);
+  if(!need.shares && !need.amount) return '影响待确认';
+  const h=(d.holdings_view||[]).find(x=>x.market===item.market && x.code===item.code);
+  const mv=Number(h?.market_value||0);
+  const qty=Number(h?.quantity||0);
+  const pctByMv = mv>0 ? (need.amount/mv*100) : 0;
+  const pctByQty = qty>0 ? (need.shares/qty*100) : 0;
+  return `约卖出 ${fmt(need.shares)} 股 / ${fmt(need.amount)} ${item.market==='US'?'USD':'CNY'}（仓位影响 ${Math.max(pctByMv,pctByQty).toFixed(1)}%）`;
+}
+function renderP1Export(d){
+  const box=document.getElementById('p1ExportBox');
+  if(!box) return;
+  const list=getP1RiskList(d);
+  if(!list.length){ box.textContent='当前无P1风控任务'; return; }
+  box.textContent=`P1风控任务 ${list.length} 条（可导出/复制）`;
+}
+function buildP1Text(d){
+  const list=getP1RiskList(d);
+  if(!list.length) return '当前无P1风控任务';
+  const cn=[]; const us=[];
+  list.forEach((x,i)=>{
+    const need=getSellNeedByCode(d,x.market,x.code);
+    const impact=calcImpactText(d,x);
+    const lineCN = `${i+1}. ${x.code} ${x.name}｜动作:${x.action}｜建议:${need.shares?`卖出 ${fmt(need.shares)} 股`:'按风控减仓'}｜${impact}｜完成:${x.done_when||'-'}`;
+    const lineUS = `${i+1}. ${x.code} ${x.name} | Action:${x.action} | Qty:${need.shares?`${fmt(need.shares)} shares`:'risk-based trim'} | Impact:${impact} | Done:${x.done_when||'-'}`;
+    if(String(x.market)==='US') us.push(lineUS); else cn.push(lineCN);
+  });
+  return ['【CN下单模板】', ...(cn.length?cn:['无']), '', '【US下单模板】', ...(us.length?us:['None'])].join('\n');
+}
+function buildNightBrief(d){
+  const ts=d.updated_at||'--';
+  const ms=d.market_summary||{};
+  const total=Number(ms.total_cny||0);
+  const cnPct=Number(ms.CN_pct||0).toFixed(1);
+  const usPct=Number(ms.US_pct||0).toFixed(1);
+  const p1=getP1RiskList(d);
+  const top=p1.slice(0,3).map(x=>`- ${x.market} ${x.code} ${x.name}：${x.action}（${x.done_when||'待复核'}）`);
+  const risk=(d.decision_cards||{}).top_risk || '无';
+  const focus=(d.decision_cards||{}).top_action || '无';
+  const tomorrow=((d.event_calendar||[]).slice(0,2)).map(x=>`- ${x.date} ${x.market} ${x.event}（${x.importance||'中'}）`);
+  return [
+    `【夜间执行简报】${ts}`,
+    `1) 资产快照：总资产 ¥${fmt(total)}｜中方 ${cnPct}%｜美方 ${usPct}%`,
+    `2) 当前首要风险：${risk}`,
+    `3) 今晚执行优先（P1风控）：`,
+    ...(top.length?top:['- 当前无P1风控动作']),
+    `4) 明早第一优先：${focus}`,
+    `5) 次日事件提醒：`,
+    ...(tomorrow.length?tomorrow:['- 暂无'])
+  ].join('\n');
+}
+
+function buildSetupWeightMap(){
+  // sync with pro.html default gates
+  const minN=20, minWin=55, minR=0.3;
+  const list=JSON.parse(localStorage.getItem('pro_reviews')||'[]');
+  const by={};
+  list.forEach(x=>{
+    const k=String(x.setup||'BUY_ZONE').toUpperCase();
+    if(!by[k]) by[k]=[];
+    by[k].push(x);
+  });
+  const out={};
+  Object.keys(by).forEach(k=>{
+    const arr=by[k];
+    const n=arr.length;
+    const wins=arr.filter(x=>Number(x.r)>0).length;
+    const avgR=n?arr.reduce((a,b)=>a+Number(b.r||0),0)/n:0;
+    const winRate=n?wins/n*100:0;
+    let weight='0.5x';
+    let reason='样本不足';
+    if(n<minN){ weight='0.5x'; reason=`样本不足(${n}/${minN})`; }
+    else if(winRate>=minWin && avgR>=minR){ weight='1.0x'; reason='通过门槛'; }
+    else if(winRate<Math.max(35,minWin-10) || avgR<0){
+      weight='0x';
+      reason = avgR<0 ? `平均R<0(${avgR.toFixed(2)})` : `胜率不达标(${winRate.toFixed(1)}%<${Math.max(35,minWin-10)}%)`;
+    } else {
+      weight='0.5x'; reason='边缘区间，谨慎';
+    }
+    out[k]={weight, reason, n, winRate, avgR};
+  });
+  return out;
+}
+
+function inferSetupFromAction(action){
+  const a=String(action||'');
+  if(a.includes('再平衡')) return 'REBALANCE';
+  if(a.includes('风控') || a.includes('减仓')) return 'RISK_CUT';
+  return 'BUY_ZONE';
+}
+
+function scoreBuyCandidate(x,d,thMap,setupWeightMap){
+  let score=60;
+  const parts=[`Base 60`];
+  const action=String(x.action||'');
+  const pr=String(x.priority||'').toUpperCase();
+  const dev=Math.abs(parseDeviation(x.note));
+
+  if(pr==='P1'){ score+=15; parts.push('+15 P1'); }
+  else if(pr==='P2'){ score+=8; parts.push('+8 P2'); }
+
+  if(action.includes('候选买入')){ score+=10; parts.push('+10 候选买入'); }
+  if(action.includes('补低配')){ score+=8; parts.push('+8 补低配'); }
+
+  const devPts=Math.min(12, dev/3);
+  if(devPts>0){ score += devPts; parts.push(`+${devPts.toFixed(1)} 偏离加分`); }
+
+  const riskMode=getRiskMode(d);
+  if(riskMode==='HIGH'){ score-=18; parts.push('-18 风险模式HIGH'); }
+  else if(riskMode==='MID'){ score-=8; parts.push('-8 风险模式MID'); }
+
+  const t=thMap[`${x.market}|${x.code}`];
+  if(t==='RED'){ score-=25; parts.push('-25 单票阈值RED'); }
+  if(t==='YELLOW'){ score-=12; parts.push('-12 单票阈值YELLOW'); }
+
+  const setup=inferSetupFromAction(action);
+  const meta=(setupWeightMap||{})[setup] || {weight:'0.5x'};
+  const w=meta.weight || '0.5x';
+  if(w==='1.0x'){ score+=12; parts.push('+12 信号权重1.0x'); }
+  else if(w==='0x'){ score-=25; parts.push('-25 信号权重0x'); }
+  else { score-=8; parts.push('-8 信号权重0.5x'); }
+
+  const finalScore=Math.max(0, Math.min(100, Math.round(score)));
+  return { finalScore, breakdown:parts.join(' | ') };
+}
+
+function decisionByScore(score, setupWeight='0.5x'){
+  if(setupWeight==='0x') return {txt:'AVOID', cls:'red'};
+  if(score>=75) return {txt:'BUY', cls:'green'};
+  if(score>=60) return {txt:'WATCH', cls:'yellow'};
+  return {txt:'AVOID', cls:'red'};
+}
+
+function entryPlanByScore(score, setupWeight='0.5x'){
+  if(setupWeight==='0x') return '禁止开仓（信号降权）';
+  if(score>=75) return '分2笔：现价/回撤2%';
+  if(score>=60) return '分2-3笔：回撤2%-4%';
+  return '仅观察，不急于入场';
+}
+
+function sizeByRisk(d){
+  const mode=getRiskMode(d);
+  if(mode==='HIGH') return '0.5x（保守）';
+  if(mode==='MID') return '0.75x（谨慎）';
+  return '1.0x（标准）';
+}
+
+function renderBuyDesk(d){
+  const body=document.getElementById('buyQueue');
+  const cards=document.getElementById('buyQueueCards');
+  const impact=document.getElementById('buyImpact');
+  const gateBox=document.getElementById('buyGateSummary');
+  if(!body || !impact) return;
+
+  const thresholds=(d.hard_thresholds||[]).filter(x=>x.metric==='Single');
+  const thMap={};
+  thresholds.forEach(x=>{ thMap[`${x.market}|${x.code}`]=String(x.status||'').toUpperCase(); });
+  const setupWeightMap=buildSetupWeightMap();
+
+  const buys=(d.execute_list||[]).filter(x=>{
+    const a=String(x.action||'');
+    return a.includes('买') || a.includes('补低配');
+  }).map(x=>{
+    const setup=inferSetupFromAction(x.action);
+    const setupMeta=(setupWeightMap||{})[setup] || {weight:'0.5x', reason:'样本不足'};
+    const setupWeight=setupMeta.weight || '0.5x';
+    const scored=scoreBuyCandidate(x,d,thMap,setupWeightMap);
+    const score=scored.finalScore;
+    const decision=decisionByScore(score, setupWeight);
+    const reason=[x.priority, x.action, x.note, `信号权重:${setupWeight}`, `主因:${setupMeta.reason||'--'}`].filter(Boolean).join(' · ');
+    return {...x, score, scoreBreakdown:scored.breakdown, decision, reason, setupWeight, setupReason:(setupMeta.reason||'')};
+  }).sort((a,b)=>b.score-a.score).slice(0,10);
+
+  if(gateBox){
+    const c={ok:0,watch:0,avoid:0};
+    buys.forEach(x=>{ if(x.decision.txt==='BUY') c.ok++; else if(x.decision.txt==='WATCH') c.watch++; else c.avoid++; });
+    gateBox.innerHTML=`门槛分布：<span class='pill green'>BUY ${c.ok}</span> <span class='pill yellow'>WATCH ${c.watch}</span> <span class='pill red'>AVOID ${c.avoid}</span> <span class='small'>（AVOID默认禁止开仓）</span>`;
+  }
+
+  if(cards) cards.innerHTML='';
+  if(!buys.length){
+    body.innerHTML=`<tr><td colspan='10' class='small'>当前无买入候选（或风险模式下以风控为先）</td></tr>`;
+    if(cards) cards.innerHTML=`<div class='mobile-card small'>当前无买入候选</div>`;
+    impact.innerHTML=`<div class='card small'>组合影响预览：暂无买入动作。</div>`;
+    return;
+  }
+
+  const pos=sizeByRisk(d);
+  const us=(d.us_open_risk||{});
+  const mode=getRiskMode(d);
+  const top=buys[0];
+  const estRiskStep = mode==='LOW' ? '+0.2%~0.5%' : (mode==='MID' ? '+0.1%~0.3%' : '+0.0%~0.2%');
+  impact.innerHTML=`<div class='card'><b>若执行Top1买入：</b>${esc(top.market)} ${esc(top.code)} ${esc(top.name)}，建议仓位 <b>${pos}</b>。</div>
+  <div class='card'><b>US开放风险预估：</b>${Number(us.open_risk_pct||0).toFixed(2)}% → <b>${Number(us.open_risk_pct||0).toFixed(2)}% ${estRiskStep}</b>（估算）</div>
+  <div class='small'>说明：评分用于排序与纪律，不替代你的主观判断。</div>`;
+
+  const avoidHint=document.getElementById('avoidHint');
+  const avoidOnly = buys.filter(x=>x.decision.txt==='AVOID');
+  let display = buys;
+  if(currentBuyFilter==='ACTIONABLE') display = buys.filter(x=>x.decision.txt!=='AVOID');
+  if(currentBuyFilter==='AVOID') display = avoidOnly;
+
+  if(avoidHint){
+    avoidHint.innerHTML = currentBuyFilter==='ACTIONABLE'
+      ? `已默认折叠 ${avoidOnly.length} 条 AVOID 候选（可点“仅AVOID”查看风险原因）`
+      : (currentBuyFilter==='AVOID' ? '当前显示 AVOID 清单（用于风险复盘）' : '当前显示全部候选');
+  }
+
+  body.innerHTML='';
+  if(cards) cards.innerHTML='';
+  if(!display.length){
+    body.innerHTML=`<tr><td colspan='10' class='small'>当前筛选下无候选</td></tr>`;
+    if(cards) cards.innerHTML=`<div class='mobile-card small'>当前筛选下无候选</div>`;
+    return;
+  }
+  display.forEach((x,idx)=>{
+    const entry=entryPlanByScore(x.score, x.setupWeight);
+    const rowStyle = x.decision.txt==='AVOID' ? " style='background:#fff4f4'" : '';
+    body.innerHTML += `<tr${rowStyle}>
+      <td>#${idx+1}</td>
+      <td>${esc(x.market)}</td>
+      <td>${esc(x.code)}</td>
+      <td>${esc(x.name)}</td>
+      <td><span class='row-chip ${x.decision.cls}'>${x.score}</span></td>
+      <td><span class='pill ${x.decision.cls}'>${x.decision.txt}</span></td>
+      <td>${entry}</td>
+      <td>${pos}</td>
+      <td class='small' title='${esc(x.scoreBreakdown||'--')}'><span>${esc(compactBreakdown(x.scoreBreakdown||'--'))}</span></td>
+      <td class='small'>${esc(x.reason)}</td>
+    </tr>`;
+    if(cards){
+      cards.innerHTML += `<div class='mobile-card'>
+        <div class='title'>#${idx+1} · ${esc(x.market)} ${esc(x.code)} ${esc(x.name)} <span class='pill ${x.decision.cls}'>${x.decision.txt}</span></div>
+        <div class='meta'>评分：${x.score} ｜ 建仓：${esc(entry)} ｜ 仓位：${esc(pos)}</div>
+        <div class='meta'>原因：${esc(x.reason)}</div>
+      </div>`;
+    }
+  });
+}
+
+function renderTankCards(d){
+  const box=document.getElementById('tankCards');
+  if(!box) return;
+  const tanks=d.risk_tanks||[];
+  if(!tanks.length){ box.innerHTML=`<div class='mobile-card small'>暂无风险油箱数据</div>`; return; }
+  box.innerHTML='';
+  tanks.forEach(t=>{
+    const lvl=String(t.risk_level||'GREEN').toUpperCase();
+    const cls=lvl==='RED'?'red':(lvl==='YELLOW'?'yellow':'green');
+    box.innerHTML += `<div class='mobile-card'>
+      <div class='title'>${esc(t.system||'-')} <span class='pill ${cls}'>${lvl}</span></div>
+      <div class='meta'>Current DD: ${esc(t.dd_current_pct||0)}% · Used: ${Number(t.dd_used_pct||0).toFixed(2)}%</div>
+    </div>`;
+  });
+}
+
+function renderDivergence(d){
+  const table=document.getElementById('divergenceTable');
+  const cards=document.getElementById('divergenceCards');
+  if(table) table.innerHTML='';
+  if(cards) cards.innerHTML='';
+  const rows=(d.divergence_signals||[]).slice(0,10);
+  if(!rows.length){
+    if(table) table.innerHTML=`<tr><td colspan='7' class='small'>当前没有需要展示的背离信号</td></tr>`;
+    if(cards) cards.innerHTML=`<div class='mobile-card small'>当前没有需要展示的背离信号</div>`;
+    return;
+  }
+  rows.forEach(x=>{
+    const dir=String(x.direction||'');
+    const dirCls=dir.includes('Bullish') ? 'green' : (dir.includes('Bearish') ? 'red' : 'yellow');
+    const conf=String(x.confidence||'low').toUpperCase();
+    const confCls=conf==='HIGH' ? 'red' : (conf==='MEDIUM' ? 'yellow' : 'green');
+    const buy=x.buy_candidate ? `<span class='pill green'>YES / 买入候选</span>` : `<span class='pill'>NO</span>`;
+    if(table){
+      table.innerHTML += `<tr>
+        <td>${esc(x.market)}</td>
+        <td>${esc(x.code)}</td>
+        <td>${esc(x.name||'-')}</td>
+        <td><span class='pill ${dirCls}'>${esc(dir)}</span></td>
+        <td><span class='pill ${confCls}'>${esc(conf)}</span></td>
+        <td>${buy}</td>
+        <td class='small'>${esc(x.summary||x.message||'-')}</td>
+      </tr>`;
+    }
+    if(cards){
+      cards.innerHTML += `<div class='mobile-card'>
+        <div class='title'>${esc(x.market)} ${esc(x.code)} ${esc(x.name||'')} <span class='pill ${dirCls}'>${esc(dir)}</span></div>
+        <div class='meta'>Confidence: <span class='pill ${confCls}'>${esc(conf)}</span> ${x.buy_candidate ? '<span class="pill green">Buy Candidate</span>' : ''}</div>
+        <div class='meta'>${esc(x.summary||x.message||'-')}</div>
+      </div>`;
+    }
+  });
+}
+
+function doneKey(x){
+  return `${x.market||''}|${x.code||''}|${x.action||''}|${x.done_when||''}`;
+}
+function getDoneMap(){
+  try{return JSON.parse(localStorage.getItem('dashboard_done_map')||'{}')||{};}catch(e){return {};}
+}
+function setDoneMap(m){
+  localStorage.setItem('dashboard_done_map', JSON.stringify(m||{}));
+}
+function markDone(item, val){
+  const m=getDoneMap();
+  m[doneKey(item)] = !!val;
+  setDoneMap(m);
+}
+function isDone(item){
+  const m=getDoneMap();
+  return !!m[doneKey(item)];
+}
+
+function setPriorityFilter(mode){
+  currentPriorityFilter=mode||'ALL';
+  document.querySelectorAll('.flt').forEach(x=>x.classList.remove('active'));
+  const btn=[...document.querySelectorAll('.flt')].find(x=>(x.dataset.pr||'ALL')===currentPriorityFilter);
+  if(btn) btn.classList.add('active');
+  mobileExpandLabel();
+}
+
+function renderExecuteList(){
+  const all=(window.__dashboardData.execute_list)||[];
+  const us=(window.__dashboardData.us_open_risk)||{};
+  const tanks=(window.__dashboardData.risk_tanks)||[];
+  const riskHigh = (String(us.status||'').toUpperCase()==='OVERLOAD') || tanks.some(x=>String(x.risk_level||'').toUpperCase()==='RED');
+
+  let list;
+  if(currentPriorityFilter==='ALL') list=all;
+  else if(currentPriorityFilter==='P1_RISK') list=all.filter(x=>String(x.priority||'').toUpperCase()==='P1' && (String(x.action||'').includes('风控')||String(x.action||'').includes('减仓')||String(x.action||'').includes('降超配')));
+  else list=all.filter(x=>x.priority===currentPriorityFilter);
+
+  // 风险模式：自动把风控动作 + P1 顶到最前（提升执行速度）
+  if(riskHigh){
+    const score=(x)=>{
+      let s=0;
+      const a=String(x.action||'');
+      if(String(x.priority||'').toUpperCase()==='P1') s-=200;
+      if(a.includes('风控')||a.includes('减仓')||a.includes('降超配')) s-=120;
+      if(a.includes('候选买入')||a.includes('补低配')) s+=60;
+      return s;
+    };
+    list=[...list].sort((a,b)=>score(a)-score(b));
+  }
+
+  let displayList = currentPriorityFilter==='ALL' ? list : list;
+  // V1.3: 手机上可只看未处理；且默认把已处理项排到底部
+  if(isMobileDevice){
+    if(mobileUndoneOnly){
+      displayList = displayList.filter(x=>!isDone(x));
+    } else {
+      displayList = [...displayList].sort((a,b)=> Number(isDone(a)) - Number(isDone(b)));
+    }
+  }
+  const body=document.getElementById('top3');
+  const cards=document.getElementById('top3Cards');
+  body.innerHTML='';
+  if(cards) cards.innerHTML='';
+  if(!displayList.length){
+    body.innerHTML=`<tr><td colspan='7' class='small'>当前筛选下无任务</td></tr>`;
+    if(cards) cards.innerHTML=`<div class='mobile-card small'>当前筛选下无任务</div>`;
+    return;
+  }
+  const priCls=(p)=> String(p||'').toUpperCase()==='P1' ? 'row-chip red' : (String(p||'').toUpperCase()==='P2' ? 'row-chip yellow' : 'row-chip green');
+  const actCls=(a)=> (String(a||'').includes('风控')||String(a||'').includes('减仓')||String(a||'').includes('降超配')) ? 'txt-red' : ((String(a||'').includes('补低配')||String(a||'').includes('候选买入')) ? 'txt-yellow' : 'txt-green');
+  displayList.forEach(x=> {
+    const impact = calcImpactText(window.__dashboardData||{}, x);
+    body.innerHTML += `<tr><td><span class='${priCls(x.priority)}'>${esc(x.priority)}</span></td><td>${esc(x.market)}</td><td>${esc(x.code)}</td><td>${esc(x.name)}</td><td class='${actCls(x.action)}'>${esc(x.action)}</td><td class='small'>${esc(impact)}</td><td>${esc(x.done_when||'-')}</td></tr>`;
+    if(cards){
+      const done=isDone(x);
+      cards.innerHTML += `<div class='mobile-card' style='${done?"opacity:.55;":""}'>
+        <div class='title'><span class='${priCls(x.priority)}'>${esc(x.priority)}</span> · ${esc(x.market)} ${esc(x.code)} ${esc(x.name)}</div>
+        <div class='meta'>动作：${esc(x.action)} ｜ 影响：${esc(impact)}</div>
+        <div class='meta'><label><input type='checkbox' class='m-done' data-k='${esc(doneKey(x))}' ${done?'checked':''}> 已处理</label></div>
+      </div>`;
+    }
+  });
+  if(cards){
+    cards.querySelectorAll('.m-done').forEach(el=>{
+      el.addEventListener('change', (e)=>{
+        const key=e.target.getAttribute('data-k')||'';
+        const m=getDoneMap();
+        m[key]=!!e.target.checked;
+        setDoneMap(m);
+        renderExecuteList();
+      });
+    });
+  }
+}
+
+function renderDailyChange(ms,d){
+  const box=document.getElementById('dayChange');
+  const cur={
+    total:Number(ms.total_cny||0),
+    cn:Number(ms.CN_value||0)+Number(ms.PM_value||0),
+    usCny:Number(ms.US_value_cny||0)
+  };
+
+  const serverBase = d.daily_baseline || d.yesterday_snapshot || d.prev_market_summary || null;
+  const base = serverBase ? {
+    total:Number(serverBase.total_cny||serverBase.total||cur.total),
+    cn:Number((serverBase.CN_value||0)+(serverBase.PM_value||0) || serverBase.cn || cur.cn),
+    usCny:Number(serverBase.US_value_cny||serverBase.usCny||cur.usCny)
+  } : cur;
+
+  const dTotal=cur.total-Number(base.total||cur.total);
+  const dCn=cur.cn-Number(base.cn||cur.cn);
+  const dUs=cur.usCny-Number(base.usCny||cur.usCny);
+  const pTotal = (Number(base.total||0)>0) ? (dTotal/base.total*100) : 0;
+  const basisNote = serverBase ? '注：以服务端昨日快照为基准。' : '注：暂缺服务端昨日快照，当前按当日基线展示。';
+  const dayHtml = `<div class='card'>总资产变化：<b class='${toneCls(dTotal)}'>${signFmt(dTotal,' CNY')}</b> <span class='small ${toneCls(dTotal)}'>(${signFmt(pTotal,'%')})</span></div>
+  <div class='card'>中方资产变化：<b class='${toneCls(dCn)}'>${signFmt(dCn,' CNY')}</b>｜美方折算变化：<b class='${toneCls(dUs)}'>${signFmt(dUs,' CNY')}</b></div>
+  <div class='small'>${basisNote}</div>`;
+  box.innerHTML = dayHtml;
+}
+
+function renderUsRisk(usOpenRisk){
+  const b=document.getElementById('usRiskBox');
+  const pct=Number(usOpenRisk.open_risk_pct||0);
+  const low=Number(usOpenRisk.target_low||8), high=Number(usOpenRisk.target_high||10);
+  const status=(usOpenRisk.status||'IN_RANGE').toUpperCase();
+  const cls=status==='OVERLOAD' ? 'risk-red' : (status==='HIGH' ? 'risk-yellow' : 'risk-green');
+  const pill=status==='OVERLOAD' ? 'red' : (status==='HIGH' ? 'yellow' : 'green');
+  const hint=status==='OVERLOAD' ? '已超 10%，优先降高波动仓位' : (status==='HIGH' ? '已进入高位区间，谨慎加仓' : '处于目标区间内');
+  const riskHtml = `<div class='card'><b>当前开放风险：</b><span class='pill ${pill}'>${pct.toFixed(2)}%</span>（目标 ${low}%-${high}%）｜金额：$${fmt(usOpenRisk.open_risk_amt||0)}</div>
+  <div class='progress lg'><span class='${cls}' style='width:${Math.min(100,pct*8)}%'></span></div>
+  <div class='small'>${hint}</div>`;
+  b.innerHTML = maskAmountText(riskHtml);
+}
+
+async function load(){
+  const d=await (await fetch('/dashboard.json?ts='+Date.now())).json();
+  window.__dashboardData=d;
+  renderAlerts(d);
+  renderRiskHero(d);
+  renderDoNow(d);
+  renderBuyDesk(d);
+  renderDivergence(d);
+
+  const ms=d.market_summary||{};
+  const updatedAt = d.updated_at || '';
+  const meta = document.getElementById('metaLine');
+  if(meta){
+    let staleHint='';
+    try{
+      const dt=new Date(updatedAt.replace(' ','T'));
+      const mins=(Date.now()-dt.getTime())/60000;
+      if(!Number.isNaN(mins)) staleHint = mins>120 ? `（⚠️ 数据可能滞后 ${Math.round(mins)} 分钟）` : `（已更新 ${Math.max(0,Math.round(mins))} 分钟前）`;
+    }catch(e){}
+    meta.textContent = `最后更新：${updatedAt || '--'} ${staleHint}`;
+  }
+
+  const total = (ms.total_cny!=null)? fmt(ms.total_cny) : '-';
+  const cnPct = Number(ms.CN_pct||0).toFixed(1);
+  const usPct = Number(ms.US_pct||0).toFixed(1);
+  const msumHtml=`汇率USD/CNY: ${((ms.USDCNY!=null)?Number(ms.USDCNY):0).toFixed(4)}<br><b>总资产（RMB）</b>: ¥${total}<br>A股: ¥${fmt(ms.CN_value)} + 私募: ¥${fmt(ms.PM_value||0)} <span class='pill blue'>中方占比 ${cnPct}%</span> | 美股: $${fmt(ms.US_value)} (折合¥${fmt(ms.US_value_cny)}) <span class='pill yellow'>美方占比 ${usPct}%</span>`;
+  document.getElementById('msum').innerHTML=maskAmountText(msumHtml);
+
+  renderDailyChange(ms,d);
+
+  const tanks=d.risk_tanks||[]; const tankBody=document.getElementById('tank'); tankBody.innerHTML='';
+  renderTankCards(d);
+  tanks.forEach(t=>{
+    const used = Number(t.dd_used_pct||0);
+    const lvl = (t.risk_level||'').toUpperCase();
+    const cls = lvl==='RED' ? 'risk-red' : (lvl==='YELLOW' ? 'risk-yellow' : 'risk-green');
+    tankBody.innerHTML += `<tr><td>${t.system}</td><td>${t.dd_target_pct}%</td><td>${t.dd_current_pct}%</td><td><div>${used.toFixed(2)}%</div><div class='progress'><span class='${cls}' style='width:${Math.min(100,used)}%'></span></div></td><td>${t.dd_remaining_pct}%</td><td><span class='pill ${lvl==='RED'?'red':(lvl==='YELLOW'?'yellow':'green')}'>${lvl}</span></td></tr>`;
+  });
+
+  renderUsRisk(d.us_open_risk||{});
+
+  const dc=d.decision_cards||{};
+  document.getElementById('focus').innerHTML=`<div class='card'><b>风险:</b> ${esc(dc.top_risk||'-')}</div><div class='card'><b>动作:</b> ${esc(dc.top_action||'-')}</div><div class='card'><b>禁止:</b> ${esc(dc.forbidden||'-')}</div>`;
+
+  renderExecuteList();
+  renderP1Export(d);
+  const nb=document.getElementById('nightBriefBox');
+  if(nb) nb.textContent='点击“🌙 生成夜间简报”可一键输出今日夜间执行摘要。';
+
+  const risk=(d.hard_thresholds||[]).filter(x=>x.metric==='Single').sort((a,b)=>b.value-a.value).slice(0,3);
+  const r3=document.getElementById('risk3'); r3.innerHTML='';
+  const r3c=document.getElementById('risk3Cards'); if(r3c) r3c.innerHTML='';
+  const stCls=(s)=> String(s||'').toUpperCase()==='RED' ? 'row-chip red' : (String(s||'').toUpperCase()==='YELLOW' ? 'row-chip yellow' : 'row-chip green');
+  risk.forEach((x,idx)=>{
+    r3.innerHTML+=`<tr><td>${x.market}</td><td>${x.code}</td><td>${esc(x.name)}</td><td>${x.value}</td><td><span class='${stCls(x.status)}'>${x.status}</span></td></tr>`;
+    if(r3c){
+      r3c.innerHTML += `<div class='mobile-card'>
+        <div class='title'>#${idx+1} · ${esc(x.market)} ${esc(x.code)} ${esc(x.name)}</div>
+        <div class='meta'>当前占比：${esc(x.value)}% ｜ 状态：<span class='${stCls(x.status)}'>${esc(x.status)}</span></div>
+      </div>`;
+    }
+  });
+  applyCompactMode();
+}
+
+function bindEvents(){
+  privacyLabel();
+  compactLabel();
+  mobileViewLabel();
+  mobileExpandLabel();
+  mobileUndoneLabel();
+  applyCompactMode();
+  applyMobileMode();
+
+  // V1.1: 手机上默认聚焦 P1，减少信息噪音
+  if(isMobileDevice && mobileCompactOn){
+    setPriorityFilter('P1');
+  }
+  const bp=document.getElementById('btnPrivacy');
+  if(bp){
+    bp.addEventListener('click', ()=>{
+      privacyOn=!privacyOn;
+      privacyLabel();
+      load();
+    });
+  }
+  document.querySelectorAll('.flt').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      setPriorityFilter(btn.dataset.pr || 'ALL');
+      renderExecuteList();
+    });
+  });
+
+  document.querySelectorAll('.buyflt').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.buyflt').forEach(x=>x.classList.remove('active'));
+      btn.classList.add('active');
+      currentBuyFilter=btn.dataset.mode || 'ALL';
+      renderBuyDesk(window.__dashboardData||{});
+    });
+  });
+
+  const bc=document.getElementById('btnCompact');
+  if(bc){
+    bc.addEventListener('click', ()=>{
+      compactOn=!compactOn;
+      compactLabel();
+      applyCompactMode();
+    });
+  }
+
+  const bmv=document.getElementById('btnMobileView');
+  if(bmv){
+    bmv.addEventListener('click', ()=>{
+      mobileCompactOn=!mobileCompactOn;
+      localStorage.setItem('dashboard_mobile_compact', mobileCompactOn ? '1' : '0');
+      mobileViewLabel();
+      applyMobileMode();
+      if(isMobileDevice){
+        setPriorityFilter(mobileCompactOn ? 'P1' : 'ALL');
+        renderExecuteList();
+      }
+    });
+  }
+
+  const bme=document.getElementById('btnMobileExpand');
+  if(bme){
+    bme.addEventListener('click', ()=>{
+      setPriorityFilter('ALL');
+      renderExecuteList();
+    });
+  }
+
+  const bmu=document.getElementById('btnMobileUndone');
+  if(bmu){
+    bmu.addEventListener('click', ()=>{
+      mobileUndoneOnly=!mobileUndoneOnly;
+      localStorage.setItem('dashboard_mobile_undone_only', mobileUndoneOnly ? '1' : '0');
+      mobileUndoneLabel();
+      renderExecuteList();
+    });
+  }
+
+  const bmr=document.getElementById('btnMobileResetDone');
+  if(bmr){
+    bmr.addEventListener('click', ()=>{
+      localStorage.removeItem('dashboard_done_map');
+      renderExecuteList();
+    });
+  }
+
+  const be=document.getElementById('btnExportP1');
+  if(be){
+    be.addEventListener('click', ()=>{
+      const txt=buildP1Text(window.__dashboardData||{});
+      const box=document.getElementById('p1ExportBox');
+      if(box) box.innerHTML=`<pre style='white-space:pre-wrap'>${esc(txt)}</pre>`;
+    });
+  }
+  const bc2=document.getElementById('btnCopyP1');
+  if(bc2){
+    bc2.addEventListener('click', async ()=>{
+      const txt=buildP1Text(window.__dashboardData||{});
+      try{ await navigator.clipboard.writeText(txt); alert('P1风控指令已复制'); }
+      catch(e){ alert('复制失败，请点“导出P1风控”手动复制'); }
+    });
+  }
+
+  const bn=document.getElementById('btnNightBrief');
+  if(bn){
+    bn.addEventListener('click', ()=>{
+      const txt=buildNightBrief(window.__dashboardData||{});
+      const box=document.getElementById('nightBriefBox');
+      if(box) box.innerHTML=`<pre style='white-space:pre-wrap'>${esc(txt)}</pre>`;
+    });
+  }
+  const bnc=document.getElementById('btnCopyNightBrief');
+  if(bnc){
+    bnc.addEventListener('click', async ()=>{
+      const txt=buildNightBrief(window.__dashboardData||{});
+      try{ await navigator.clipboard.writeText(txt); alert('夜间简报已复制'); }
+      catch(e){ alert('复制失败，请先点击“生成夜间简报”后手动复制'); }
+    });
+  }
+
+  const br=document.getElementById('btnRefresh');
+  if(br){
+    br.addEventListener('click', async ()=>{
+      br.disabled=true; br.textContent='刷新中...';
+      try{ await load(); const el=document.getElementById('loadStatus'); if(el){el.className='status-pill ok'; el.innerHTML='<span class="dot"></span>数据正常';}}
+      catch(e){ const el=document.getElementById('loadStatus'); if(el){el.className='status-pill err'; el.innerHTML='<span class="dot"></span>加载失败';} }
+      finally{ br.disabled=false; br.textContent='立即刷新'; }
+    });
+  }
+}
+
+async function refreshOnce(){
+  try{
+    await load();
+    window.__refreshState.failCount=0;
+    const el=document.getElementById('loadStatus');
+    if(el){ el.className='status-pill ok'; el.innerHTML='<span class="dot"></span>数据正常'; }
+    return true;
+  }catch(err){
+    window.__refreshState.failCount += 1;
+    const el=document.getElementById('loadStatus');
+    if(el){ el.className='status-pill err'; el.innerHTML='<span class="dot"></span>加载失败'; }
+    if(document.getElementById('msum') && !window.__dashboardData.market_summary){
+      document.getElementById('msum').innerText='数据加载失败，请刷新重试';
+    }
+    console.error(err);
+    return false;
+  }
+}
+
+function scheduleNextRefresh(){
+  const s=window.__refreshState;
+  if(s.timer) clearTimeout(s.timer);
+  const hiddenBoost=document.hidden ? 2 : 1;
+  const backoff=Math.min(s.maxMs, s.baseMs * Math.pow(2, Math.min(3, s.failCount)));
+  const nextMs=Math.min(s.maxMs, backoff * hiddenBoost);
+  s.timer=setTimeout(async ()=>{
+    await refreshOnce();
+    scheduleNextRefresh();
+  }, nextMs);
+}
+function startRiskHeroTicker(){
+  if(window.__riskTicker) clearInterval(window.__riskTicker);
+  window.__riskTicker=setInterval(()=>{
+    if(window.__dashboardData && Object.keys(window.__dashboardData).length){
+      renderRiskHero(window.__dashboardData);
+    }
+  }, 1000);
+}
+
+bindEvents();
+refreshOnce();
+startRiskHeroTicker();
+scheduleNextRefresh();
+document.addEventListener('visibilitychange', ()=>{
+  scheduleNextRefresh();
+});
+</script>
+</body></html>
